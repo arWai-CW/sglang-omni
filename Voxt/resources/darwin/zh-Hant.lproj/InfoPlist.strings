@@ -1,0 +1,8 @@
+/* The permission prompts in Traditional Chinese. macOS shows these in place
+   of the English ones in Info.plist (mygo.json, macos.infoPlist) when Voxt's
+   language is Traditional Chinese. Keep the keys in step with mygo.json
+   (TestPermissionPromptsOneLanguage). */
+
+"NSMicrophoneUsageDescription" = "Voxt 會在你使用快捷鍵、開始會議，或開啟 SGLive 麥克風時錄下你的聲音，並在這台 Mac 上進行辨識，或交由你設定的語音服務處理。";
+"NSAudioCaptureUsageDescription" = "進行會議時，Voxt 會錄下其他 App 播放的聲音，並在這台 Mac 上進行辨識，或交由你為會議選擇的語音服務處理。";
+"NSSpeechRecognitionUsageDescription" = "系統聽寫會使用 macOS 內建的語音辨識在這台 Mac 上辨識你的聲音，音訊不會離開這台 Mac。";

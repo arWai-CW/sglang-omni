@@ -52,15 +52,18 @@ func TestPermissionPromptsOneLanguage(t *testing.T) {
 		t.Error("helper/Support/Info.plist: Chinese in the helper's English prompts")
 	}
 
-	chinese := readStrings(t, "resources/darwin/zh-Hans.lproj/InfoPlist.strings")
-	for key := range english {
-		if !hasHan(chinese[key]) {
-			t.Errorf("zh-Hans.lproj/InfoPlist.strings: no Chinese text for %s", key)
+	for _, locale := range []string{"zh-Hans", "zh-Hant"} {
+		path := "resources/darwin/" + locale + ".lproj/InfoPlist.strings"
+		chinese := readStrings(t, path)
+		for key := range english {
+			if !hasHan(chinese[key]) {
+				t.Errorf("%s: no Chinese text for %s", path, key)
+			}
 		}
-	}
-	for key := range chinese {
-		if _, ok := english[key]; !ok {
-			t.Errorf("zh-Hans.lproj/InfoPlist.strings: %s is not in mygo.json", key)
+		for key := range chinese {
+			if _, ok := english[key]; !ok {
+				t.Errorf("%s: %s is not in mygo.json", path, key)
+			}
 		}
 	}
 	if own := readStrings(t, "resources/darwin/en.lproj/InfoPlist.strings"); len(own) > 0 {

@@ -112,11 +112,25 @@ func TestTranslatorUsesExplicitLocale(t *testing.T) {
 func TestMatch(t *testing.T) {
 	for in, want := range map[string]string{
 		"": "en", "en": "en", "en-GB": "en", "fr-FR": "en",
-		"zh": "zh-Hans", "zh-CN": "zh-Hans", "zh-Hans": "zh-Hans", "zh_Hans_CN": "zh-Hans", "zh-TW": "en", "ZH-HANS": "zh-Hans",
+		"zh": "zh-Hans", "zh-CN": "zh-Hans", "zh-Hans": "zh-Hans", "zh_Hans_CN": "zh-Hans", "ZH-HANS": "zh-Hans",
+		"zh-TW": "zh-Hant", "zh-HK": "zh-Hant", "zh-MO": "zh-Hant", "zh-Hant": "zh-Hant", "zh_Hant_TW": "zh-Hant", "zh_Hant_HK": "zh-Hant", "ZH-HANT": "zh-Hant", "yue": "zh-Hant", "yue-HK": "zh-Hant",
 	} {
 		if got := Match(in); got != want {
 			t.Errorf("Match(%q) = %q, want %q", in, got, want)
 		}
+	}
+}
+
+func TestTraditionalChinese(t *testing.T) {
+	defer SetLocale("en")
+	if got := SetLocale("zh_TW"); got != "zh-Hant" || Locale() != "zh-Hant" {
+		t.Fatal(got)
+	}
+	if got := T("Settings"); got != "設定" {
+		t.Error(got)
+	}
+	if got := N(1, "%d line", "%d lines", 1); got != "1 行" {
+		t.Error("zh-Hant has no singular, so it uses the translation of other:", got)
 	}
 }
 

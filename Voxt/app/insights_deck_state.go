@@ -200,7 +200,7 @@ func insightsPagesLine(translator *i18n.Translator, chars int) string {
 // weekday's letter.
 func insightsLastWeek(translator *i18n.Translator, log activity.Log, now time.Time) []insightsWeekdayViewState {
 	names := []rune("SMTWTFS")
-	if translator.Locale() == "zh-Hans" {
+	if i18n.IsChinese(translator.Locale()) {
 		names = []rune("日一二三四五六")
 	}
 	week := make([]insightsWeekdayViewState, 7)

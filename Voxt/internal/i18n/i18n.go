@@ -48,10 +48,15 @@ var current atomic.Pointer[catalog]
 func init() { SetLocale("en") }
 
 // Supported lists the UI languages, as BCP-47 tags, English first.
-func Supported() []string { return []string{"en", "zh-Hans"} }
+func Supported() []string { return []string{"en", "zh-Hans", "zh-Hant"} }
+
+// IsChinese reports whether tag is a Chinese UI locale (Simplified or Traditional).
+func IsChinese(tag string) bool {
+	return tag == "zh-Hans" || tag == "zh-Hant"
+}
 
 // Name is the name of a supported language in that language, as a
-// language picker shows it ("English", "简体中文"); the tag itself for
+// language picker shows it ("English", "简体中文", "繁體中文"); the tag itself for
 // others.
 func Name(tag string) string {
 	switch tag {
@@ -59,6 +64,8 @@ func Name(tag string) string {
 		return "English"
 	case "zh-Hans":
 		return "简体中文"
+	case "zh-Hant":
+		return "繁體中文"
 	}
 	return tag
 }
@@ -169,15 +176,19 @@ func readMessages(fsys fs.FS, tag string) (map[string]string, error) {
 	return messages, nil
 }
 
-// Match maps a system or user locale ("zh-CN", "zh_Hans_CN", "en-GB") to
+// Match maps a system or user locale ("zh-CN", "zh_Hans_CN", "zh-TW", "zh_Hant_HK", "en-GB") to
 // the closest supported tag, English when none is close.
 func Match(tag string) string {
 	t := strings.ToLower(strings.ReplaceAll(tag, "_", "-"))
 	switch {
+	case strings.HasPrefix(t, "zh-hant") || t == "zh-tw" || strings.HasPrefix(t, "zh-tw-") ||
+		t == "zh-hk" || strings.HasPrefix(t, "zh-hk-") || t == "zh-mo" || strings.HasPrefix(t, "zh-mo-") ||
+		t == "yue" || strings.HasPrefix(t, "yue-"):
+		return "zh-Hant"
 	case t == "zh" || strings.HasPrefix(t, "zh-hans") || t == "zh-cn" || t == "zh-sg" || strings.HasPrefix(t, "zh-cn-"):
 		return "zh-Hans"
 	}
-	// Exact matches of other supported tags (none yet besides en).
+	// Exact matches of other supported tags.
 	for _, s := range Supported() {
 		if strings.EqualFold(s, tag) {
 			return s

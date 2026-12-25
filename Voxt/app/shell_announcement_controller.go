@@ -91,7 +91,7 @@ func (a *app) checkAnnouncements() {
 	version := a.version
 	base, client, docs, notes := a.announceURL, a.networkFor(a.prefs).Client, a.lib.store.Documents(), a.notes
 	stored := slices.Clone(a.notices)
-	chinese := i18n.Locale() == "zh-Hans"
+	chinese := i18n.IsChinese(i18n.Locale())
 	a.async(func() {
 		defer a.post(func() { a.announceBusy = false })
 		defer client.CloseIdleConnections() // a client of its own each time, whose idle connections never time out

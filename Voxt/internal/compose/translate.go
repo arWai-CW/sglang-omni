@@ -11,7 +11,7 @@ import (
 // TargetLanguages are the languages Translate offers, in the menu's
 // order (Voxt's list, with Simplified and Traditional Chinese apart).
 var TargetLanguages = []string{
-	"en", "zh-Hans", "zh-Hant", "ja", "ko", "es", "fr", "de", "it", "pt", "ru",
+	"en", "zh-Hans", "zh-Hant", "yue", "ja", "ko", "es", "fr", "de", "it", "pt", "ru",
 	"nl", "tr", "pl", "uk", "ar", "he", "hi", "th", "vi", "id", "ms",
 }
 
@@ -19,14 +19,22 @@ var TargetLanguages = []string{
 // table's name, with "zh-Hans" and "zh-Hant" as Simplified and
 // Traditional Chinese.
 func LanguageName(code, set string) string {
-	zh := set == Chinese || strings.HasPrefix(strings.ToLower(set), "zh")
+	lowerSet := strings.ToLower(strings.ReplaceAll(set, "_", "-"))
+	zh := set == Chinese || strings.HasPrefix(lowerSet, "zh")
+	hant := strings.Contains(lowerSet, "hant") || strings.Contains(lowerSet, "-tw") || strings.Contains(lowerSet, "-hk") || strings.Contains(lowerSet, "-mo")
 	switch strings.ToLower(strings.TrimSpace(code)) {
 	case "zh-hans", "zh-cn", "zh-sg":
+		if hant {
+			return "簡體中文"
+		}
 		if zh {
 			return "简体中文"
 		}
 		return "Simplified Chinese"
 	case "zh-hant", "zh-tw", "zh-hk", "zh-mo":
+		if hant {
+			return "繁體中文"
+		}
 		if zh {
 			return "繁体中文"
 		}
@@ -283,6 +291,9 @@ func WrittenIn(text string, codes ...string) string {
 // targetCode is Translate's code (TargetLanguages) for a lang code.
 func targetCode(code string) string {
 	if lang.Canonical(code) == "zh" {
+		if lang.ChineseScript(code, nil) == "zh-Hant" {
+			return "zh-Hant"
+		}
 		return "zh-Hans"
 	}
 	return code

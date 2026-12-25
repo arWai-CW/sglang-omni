@@ -215,7 +215,8 @@ func TestSpeechLang(t *testing.T) {
 	}{
 		{"en first, zh second (#3398)", []string{"en-US", "zh-Hans-US"}, "", "", nil, ""},
 		{"zh system", []string{"zh-Hans-CN"}, "", "", nil, "zh"},
-		{"zh-Hant system", []string{"zh-Hant-TW"}, "", "", nil, ""},
+		{"zh-Hant system", []string{"zh-Hant-TW"}, "", "", nil, "zh"},
+		{"en system, Traditional Chinese app", []string{"en-US"}, "zh-Hant", "", nil, "zh"},
 		{"ja system", []string{"ja-JP"}, "", "", nil, ""},
 		{"fr system", []string{"fr-FR"}, "", "", nil, ""},
 		{"en system, Chinese app", []string{"en-US"}, "zh-Hans", "", nil, "zh"},

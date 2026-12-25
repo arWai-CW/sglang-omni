@@ -64,7 +64,7 @@ func buildHomeActivityViewState(translator *i18n.Translator, log activity.Log, n
 
 // homeActivityDate is a square's day, as its tooltip's first line says it.
 func homeActivityDate(translator *i18n.Translator, day time.Time) string {
-	if translator.Locale() == "zh-Hans" {
+	if i18n.IsChinese(translator.Locale()) {
 		return fmt.Sprintf("%d年%d月%d日", day.Year(), day.Month(), day.Day())
 	}
 	return day.Format("Jan 2, 2006")
@@ -86,7 +86,7 @@ func (day homeActivityDayViewState) summary() string {
 }
 
 func homeActivityMonth(translator *i18n.Translator, month time.Month) string {
-	if translator.Locale() == "zh-Hans" {
+	if i18n.IsChinese(translator.Locale()) {
 		return fmt.Sprintf("%d月", month)
 	}
 	return month.String()[:3]

@@ -301,7 +301,7 @@ type featureDemoText struct {
 
 // demoSentence is the Translate preview's sentence, by language; the rest show it in English.
 var demoSentence = map[string]string{
-	"en": "The demo has moved, so let’s pick it up next week", "zh-Hans": "演示改期了，我们下周再说", "zh-Hant": "示範改期了，我們下週再說",
+	"en": "The demo has moved, so let’s pick it up next week", "zh-Hans": "演示改期了，我们下周再说", "zh-Hant": "示範改期了，我們下週再說", "yue": "示範改咗期，我哋下個禮拜再講",
 	"ja": "デモは延期になったので、来週また話しましょう", "ko": "데모가 연기됐으니 다음 주에 다시 얘기해요", "es": "La demo se ha aplazado, lo vemos la semana que viene",
 	"fr": "La démo est reportée, on en reparle la semaine prochaine", "de": "Die Demo ist verschoben, wir sprechen nächste Woche weiter",
 }

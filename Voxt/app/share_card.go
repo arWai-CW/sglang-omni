@@ -331,7 +331,7 @@ func shareListening(c *ui.Context, state *shareCardViewState, actions shareActio
 func shareSaid(c *ui.Context, state *shareCardViewState, actions shareActions, chrome bool) {
 	ink, _, muted := shareInk(state.Dark)
 	ellipsis := "…"
-	if i18n.Locale() == "zh-Hans" {
+	if i18n.IsChinese(i18n.Locale()) {
 		ellipsis = "……"
 	}
 	ui.Text(c, state.Text).FontSize(17).FontWeight(600).LineHeight(1.5).TextColor(ink).MaxLines(3).Ellipsis(ellipsis)

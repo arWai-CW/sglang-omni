@@ -71,8 +71,11 @@ func TestLookup(t *testing.T) {
 		}
 	}
 	zh, _ := Lookup("fr")
-	if zh.NameIn("zh-Hans") != "法语" || zh.NameIn("en") != "French" {
-		t.Errorf("NameIn: %q %q", zh.NameIn("zh-Hans"), zh.NameIn("en"))
+	if zh.NameIn("zh-Hans") != "法语" || zh.NameIn("zh-Hant") != "法語" || zh.NameIn("en") != "French" {
+		t.Errorf("NameIn: %q %q %q", zh.NameIn("zh-Hans"), zh.NameIn("zh-Hant"), zh.NameIn("en"))
+	}
+	if yue, _ := Lookup("yue"); yue.NameIn("zh-Hans") != "粤语" || yue.NameIn("zh-Hant") != "粵語" || yue.NameIn("en") != "Cantonese" {
+		t.Errorf("NameIn(yue): %q %q %q", yue.NameIn("zh-Hans"), yue.NameIn("zh-Hant"), yue.NameIn("en"))
 	}
 	if l, _ := Lookup("aae"); l.NameIn("zh-Hans") != "Arbëreshë Albanian" {
 		t.Error("NameIn should fall back to English")

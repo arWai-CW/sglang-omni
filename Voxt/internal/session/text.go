@@ -25,17 +25,24 @@ func TranslateTarget(s settings.Settings, locale, override string) string {
 	if main == "" {
 		main = locale
 	}
+	chineseTarget := "zh-Hans"
+	if lang.ChineseScript("zh", []string{locale}) == "zh-Hant" {
+		chineseTarget = "zh-Hant"
+	}
 	for _, other := range s.General.OtherLanguages {
 		switch code := lang.Canonical(other); code {
 		case lang.Canonical(main):
 		case "zh":
-			return "zh-Hans"
+			if script := lang.ChineseScript(other, nil); script != "" {
+				return script
+			}
+			return chineseTarget
 		default:
 			return other
 		}
 	}
 	if lang.Canonical(main) == "en" {
-		return "zh-Hans"
+		return chineseTarget
 	}
 	return "en"
 }

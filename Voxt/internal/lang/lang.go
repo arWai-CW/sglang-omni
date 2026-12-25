@@ -40,10 +40,15 @@ type Language struct {
 	zh string
 }
 
-// NameIn is the language's name for a UI in locale: the Simplified Chinese
-// name for "zh…" locales when known, else the English name.
+// NameIn is the language's name for a UI in locale: the Chinese name
+// (Traditional for zh-Hant/TW/HK/MO, Simplified for other "zh…" locales)
+// when known, else the English name.
 func (l Language) NameIn(locale string) string {
-	if strings.HasPrefix(strings.ToLower(locale), "zh") && l.zh != "" {
+	lower := strings.ToLower(strings.ReplaceAll(locale, "_", "-"))
+	if strings.HasPrefix(lower, "zh") && l.zh != "" {
+		if strings.Contains(lower, "hant") || strings.Contains(lower, "-tw") || strings.Contains(lower, "-hk") || strings.Contains(lower, "-mo") {
+			return RenderChineseScript(l.zh, "zh-Hant")
+		}
 		return l.zh
 	}
 	return l.Name
