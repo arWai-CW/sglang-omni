@@ -1,0 +1,229 @@
+{
+  "name": "palette-all",
+  "kind": "shell-palette",
+  "shell_ui": {
+    "palette_open": true
+  },
+  "shell_palette": {
+    "items": [
+      {
+        "id": "go/home",
+        "group": "前往",
+        "title": "首頁",
+        "keys": "⌘1"
+      },
+      {
+        "id": "go/history",
+        "group": "前往",
+        "title": "歷史",
+        "keys": "⌘2"
+      },
+      {
+        "id": "go/notes",
+        "group": "前往",
+        "title": "筆記",
+        "keys": "⌘3"
+      },
+      {
+        "id": "go/meetings",
+        "group": "前往",
+        "title": "會議",
+        "keys": "⌘4"
+      },
+      {
+        "id": "go/tasks",
+        "group": "前往",
+        "title": "任務"
+      },
+      {
+        "id": "go/dictionary",
+        "group": "前往",
+        "title": "詞典",
+        "keys": "⌘5"
+      },
+      {
+        "id": "go/snippets",
+        "group": "前往",
+        "title": "片段"
+      },
+      {
+        "id": "go/app-enhancement",
+        "group": "前往",
+        "title": "應用程式規則"
+      },
+      {
+        "id": "go/logs",
+        "group": "前往",
+        "title": "日誌"
+      },
+      {
+        "id": "go/lab",
+        "group": "前往",
+        "title": "Lab"
+      },
+      {
+        "id": "go/lab-transcribe",
+        "group": "前往",
+        "title": "Lab：轉錄"
+      },
+      {
+        "id": "go/lab-translate",
+        "group": "前往",
+        "title": "Lab：翻譯"
+      },
+      {
+        "id": "go/lab-rewrite",
+        "group": "前往",
+        "title": "Lab：提問"
+      },
+      {
+        "id": "go/lab-meetings",
+        "group": "前往",
+        "title": "Lab：會議"
+      },
+      {
+        "id": "go/lab-tasks",
+        "group": "前往",
+        "title": "Lab：任務"
+      },
+      {
+        "id": "go/lab-experiments",
+        "group": "前往",
+        "title": "Lab：實驗"
+      },
+      {
+        "id": "go/settings",
+        "group": "前往",
+        "title": "設定",
+        "keys": "⌘,"
+      },
+      {
+        "id": "go/models",
+        "group": "設定",
+        "title": "AI 與語音"
+      },
+      {
+        "id": "go/settings/general",
+        "group": "設定",
+        "title": "一般"
+      },
+      {
+        "id": "go/settings/shortcuts",
+        "group": "設定",
+        "title": "快捷鍵"
+      },
+      {
+        "id": "go/settings/languages",
+        "group": "設定",
+        "title": "語言"
+      },
+      {
+        "id": "go/settings/appearance",
+        "group": "設定",
+        "title": "外觀"
+      },
+      {
+        "id": "go/settings/audio",
+        "group": "設定",
+        "title": "麥克風與聲音"
+      },
+      {
+        "id": "go/settings/privacy",
+        "group": "設定",
+        "title": "隱私權"
+      },
+      {
+        "id": "go/settings/storage",
+        "group": "設定",
+        "title": "歷史與儲存"
+      },
+      {
+        "id": "go/settings/permissions",
+        "group": "設定",
+        "title": "權限"
+      },
+      {
+        "id": "go/settings/about",
+        "group": "設定",
+        "title": "診斷與關於"
+      },
+      {
+        "id": "go/language-models",
+        "group": "設定",
+        "title": "AI 服務"
+      },
+      {
+        "id": "go/settings/transcribe",
+        "group": "設定",
+        "title": "轉錄"
+      },
+      {
+        "id": "go/settings/translate",
+        "group": "設定",
+        "title": "翻譯"
+      },
+      {
+        "id": "go/settings/rewrite",
+        "group": "設定",
+        "title": "提問"
+      },
+      {
+        "id": "go/settings/meetings",
+        "group": "設定",
+        "title": "會議"
+      },
+      {
+        "id": "palette",
+        "group": "顯示",
+        "title": "命令面板",
+        "keys": "⌘K"
+      },
+      {
+        "id": "shortcuts",
+        "group": "顯示",
+        "title": "鍵盤快捷鍵",
+        "keys": "?"
+      },
+      {
+        "id": "helper-restart",
+        "group": "顯示",
+        "title": "重新啟動輔助程序"
+      },
+      {
+        "id": "check-updates",
+        "group": "顯示",
+        "title": "檢查更新…"
+      },
+      {
+        "id": "theme/dark",
+        "group": "外觀",
+        "title": "主題：深色"
+      },
+      {
+        "id": "theme/light",
+        "group": "外觀",
+        "title": "主題：淺色"
+      },
+      {
+        "id": "theme/transparent",
+        "group": "外觀",
+        "title": "主題：半透明"
+      },
+      {
+        "id": "lang/en",
+        "group": "語言",
+        "title": "English"
+      },
+      {
+        "id": "lang/zh-Hans",
+        "group": "語言",
+        "title": "简体中文"
+      },
+      {
+        "id": "lang/zh-Hant",
+        "group": "語言",
+        "title": "繁體中文"
+      }
+    ]
+  }
+}

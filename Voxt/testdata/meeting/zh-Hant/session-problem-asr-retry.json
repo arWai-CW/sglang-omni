@@ -1,0 +1,55 @@
+{
+  "name": "session-problem-asr-retry",
+  "kind": "session-overlay",
+  "session": {
+    "revision": 2,
+    "session_id": "session-problem",
+    "state": "failed",
+    "problem_code": "asr",
+    "mode": "notice",
+    "pill": {
+      "kind": "",
+      "title": "",
+      "working_label": "",
+      "elapsed_text": "",
+      "levels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "heard": false,
+      "starting": false,
+      "waiting": "",
+      "can_think": false
+    },
+    "notice": {
+      "text": "語音辨識失敗：語音辨識模型已停止或沒有回應。請稍後再試。",
+      "action": "retry",
+      "action_label": "重試",
+      "tone": "error"
+    }
+  },
+  "session_ui": {
+    "overlay": {
+      "position": "top",
+      "opacity": 0.8,
+      "radius": 16,
+      "margin": 152,
+      "show_time": false,
+      "live_lines": false
+    }
+  }
+}

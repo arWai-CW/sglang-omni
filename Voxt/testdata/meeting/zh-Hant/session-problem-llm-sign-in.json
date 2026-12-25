@@ -1,0 +1,55 @@
+{
+  "name": "session-problem-llm-sign-in",
+  "kind": "session-overlay",
+  "session": {
+    "revision": 2,
+    "session_id": "session-problem",
+    "state": "failed",
+    "problem_code": "llm",
+    "mode": "notice",
+    "pill": {
+      "kind": "",
+      "title": "",
+      "working_label": "",
+      "elapsed_text": "",
+      "levels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "heard": false,
+      "starting": false,
+      "waiting": "",
+      "can_think": false
+    },
+    "notice": {
+      "text": "語言模型出錯：ChatGPT 的登入已失效，請在「設定 › AI 與語音」裡重新登入",
+      "action": "signin",
+      "action_label": "登入",
+      "tone": "error"
+    }
+  },
+  "session_ui": {
+    "overlay": {
+      "position": "top",
+      "opacity": 0.8,
+      "radius": 16,
+      "margin": 152,
+      "show_time": false,
+      "live_lines": false
+    }
+  }
+}

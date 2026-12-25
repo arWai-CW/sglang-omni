@@ -1,0 +1,8 @@
+{
+  "name": "start-system-denied",
+  "kind": "start",
+  "start": {
+    "code": "meeting.system.unavailable",
+    "text": "無法錄製系統音訊。請在「系統設定 → 隱私權與安全性 → 螢幕與系統音訊錄製」裡允許 Voxt，或只錄制麥克風。"
+  }
+}

@@ -218,6 +218,11 @@
         "id": "lang/zh-Hans",
         "group": "语言",
         "title": "简体中文"
+      },
+      {
+        "id": "lang/zh-Hant",
+        "group": "语言",
+        "title": "繁體中文"
       }
     ]
   }

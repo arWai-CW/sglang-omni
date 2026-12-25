@@ -1,0 +1,44 @@
+{
+  "name": "remote-chatgpt-problem-timeout",
+  "kind": "remote-dialog",
+  "remote_dialog": {
+    "open": true,
+    "kind": "llm",
+    "id": "fixture",
+    "account": "llm.fixture",
+    "name": "Fixture service",
+    "subtitle": "線上語言模型，使用你的 ChatGPT 方案",
+    "what": "辨識出的文字和選取的文字會發送到下面地址的服務",
+    "has_key_url": true,
+    "chatgpt": {
+      "running": false,
+      "signed_in": false,
+      "error": "登入逾時，瀏覽器一直沒有回到 Voxt",
+      "error_more": "chatgpt sign-in: timeout",
+      "code": "timeout"
+    },
+    "model_options": [
+      "fixture-model",
+      "other-model",
+      "其他模型…"
+    ],
+    "other_model": "其他模型…",
+    "can_test": false,
+    "test": {
+      "state": "empty"
+    },
+    "show_remove": true,
+    "saving": false,
+    "unsaved": false,
+    "form": {
+      "model": "fixture-model",
+      "generation": {
+        "think": "開啟",
+        "format": "純文字",
+        "verbosity": "預設",
+        "usage": true,
+        "api": "Chat Completions"
+      }
+    }
+  }
+}

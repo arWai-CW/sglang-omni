@@ -1,0 +1,76 @@
+{
+  "name": "permission-restricted",
+  "kind": "onboarding",
+  "onboarding": {
+    "open": true,
+    "step": 1,
+    "step_titles": [
+      "歡迎",
+      "權限",
+      "模型",
+      "轉錄",
+      "翻譯",
+      "提問",
+      "更多"
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "title": "權限",
+    "subtitle": "Voxt 需要麥克風來聽你說話，需要輔助使用把結果輸入到光標處。在這裡允許，或以後在「設定 › 權限」裡允許。",
+    "recording": false,
+    "permissions": {
+      "ask_required": true,
+      "microphone": {
+        "code": "restricted",
+        "text": "受組織限制",
+        "ok": false,
+        "can_ask": false,
+        "can_open": true,
+        "ask_action": "microphone",
+        "ask_tooltip": ""
+      },
+      "access": {
+        "code": "denied",
+        "text": "未允許",
+        "ok": false,
+        "can_ask": true,
+        "can_open": true,
+        "ask_action": "accessibility",
+        "ask_tooltip": "把 Voxt 加入系統設定中的清單"
+      },
+      "speech": {
+        "code": "restricted",
+        "text": "受組織限制",
+        "ok": false,
+        "can_ask": false,
+        "can_open": true,
+        "ask_action": "speechRecognition",
+        "ask_tooltip": ""
+      },
+      "system_audio": {
+        "code": "notDetermined",
+        "text": "還沒請求",
+        "ok": false,
+        "can_ask": true,
+        "can_open": false,
+        "ask_action": "systemAudio",
+        "ask_tooltip": "把 Voxt 加入系統設定中的清單"
+      }
+    },
+    "footer": {
+      "mode": "next",
+      "busy": false,
+      "back": true,
+      "continue_label": "繼續",
+      "continue_tooltip": "",
+      "continue_disabled": false
+    }
+  }
+}

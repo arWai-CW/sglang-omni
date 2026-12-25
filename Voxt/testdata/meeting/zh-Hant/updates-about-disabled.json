@@ -1,0 +1,17 @@
+{
+  "name": "updates-about-disabled",
+  "kind": "updates-settings",
+  "updates_settings": {
+    "available": true,
+    "known": true,
+    "enabled": false,
+    "check_only": false,
+    "bundle_updated": false,
+    "auto_check": true,
+    "auto_install": false,
+    "beta": false,
+    "check_description": "這個副本不能自動更新，因為它是開發版，或者 Voxt 對所在的資料夾沒有寫入權限。請把 Voxt 移到「應用程式」資料夾。",
+    "automatic_description": "每天檢查一次，安裝前會先詢問",
+    "beta_note": "只接收正式版"
+  }
+}

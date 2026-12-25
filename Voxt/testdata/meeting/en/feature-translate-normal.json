@@ -104,6 +104,11 @@
             "custom": false
           },
           {
+            "label": "Cantonese",
+            "value": "yue",
+            "custom": false
+          },
+          {
             "label": "Japanese",
             "value": "ja",
             "custom": false

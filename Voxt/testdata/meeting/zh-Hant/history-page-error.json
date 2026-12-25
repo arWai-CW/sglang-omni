@@ -1,0 +1,135 @@
+{
+  "name": "history-page-error",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "fixture read failed",
+    "kind": "transcribe",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [
+      {
+        "id": "history-inserted",
+        "title": "Weekly plan",
+        "failed_title": false,
+        "meta": "轉錄，在 Notes，5 分鐘前",
+        "selected": false,
+        "copy_text": "Weekly plan\nI'll send the new agenda tonight.",
+        "raw_copy_text": "weekly plan\nI'll send the new agenda tonight",
+        "can_reveal": true,
+        "retry": {
+          "available": true,
+          "wanted": false,
+          "active": false,
+          "label": "重新辨識",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      },
+      {
+        "id": "history-translated",
+        "title": "晚上好",
+        "failed_title": false,
+        "meta": "翻譯，在 Notes，5 分鐘前 · 未輸入",
+        "selected": false,
+        "copy_text": "晚上好",
+        "raw_copy_text": "good evening",
+        "can_reveal": true,
+        "retry": {
+          "available": true,
+          "wanted": false,
+          "active": false,
+          "label": "重新辨識",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      },
+      {
+        "id": "history-rewritten",
+        "title": "A formal answer",
+        "failed_title": false,
+        "meta": "提問，在 Notes，5 分鐘前",
+        "selected": false,
+        "copy_text": "A formal answer",
+        "raw_copy_text": "Rewrite formally",
+        "can_reveal": true,
+        "retry": {
+          "available": true,
+          "wanted": false,
+          "active": false,
+          "label": "重新辨識",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      },
+      {
+        "id": "history-failed",
+        "title": "沒有收到內容",
+        "failed_title": true,
+        "meta": "轉錄，在 Notes，5 分鐘前",
+        "selected": false,
+        "copy_text": "",
+        "raw_copy_text": "",
+        "can_reveal": false,
+        "retry": {
+          "available": false,
+          "wanted": true,
+          "active": false,
+          "label": "重試",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      },
+      {
+        "id": "history-cancelled",
+        "title": "沒有收到內容",
+        "failed_title": true,
+        "meta": "轉錄，在 Notes，5 分鐘前 · 可以重試",
+        "selected": false,
+        "copy_text": "",
+        "raw_copy_text": "",
+        "can_reveal": true,
+        "retry": {
+          "available": true,
+          "wanted": true,
+          "active": false,
+          "label": "重試",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      },
+      {
+        "id": "history-degraded",
+        "title": "晚上好",
+        "failed_title": false,
+        "meta": "翻譯，在 Notes，5 分鐘前 · 未輸入",
+        "selected": false,
+        "copy_text": "晚上好",
+        "raw_copy_text": "good evening",
+        "can_reveal": true,
+        "retry": {
+          "available": true,
+          "wanted": false,
+          "active": false,
+          "label": "重新辨識",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "history-page-empty-translate",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "translate",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [],
+    "empty": {
+      "search": false,
+      "kind": "translate",
+      "title": "還沒有翻譯紀錄",
+      "body": "譯文會和原文一起顯示在這裡",
+      "action_label": "設定翻譯"
+    }
+  }
+}

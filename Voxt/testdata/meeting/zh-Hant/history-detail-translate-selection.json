@@ -1,0 +1,110 @@
+{
+  "name": "history-detail-translate-selection",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "translate",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [
+      {
+        "id": "history-translated",
+        "title": "晚上好",
+        "failed_title": false,
+        "meta": "翻譯，在 Notes，5 分鐘前 · 未輸入",
+        "selected": true,
+        "copy_text": "晚上好",
+        "raw_copy_text": "good evening",
+        "can_reveal": true,
+        "retry": {
+          "available": true,
+          "wanted": false,
+          "active": false,
+          "label": "重新辨識",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      }
+    ],
+    "detail": {
+      "id": "history-translated",
+      "meta": "翻譯，在 Notes，5 分鐘前",
+      "text_blocks": [
+        {
+          "key": "hist-result",
+          "copy_label": "複製結果",
+          "text": "晚上好",
+          "formatted": true
+        },
+        {
+          "key": "hist-said",
+          "title": "你說",
+          "copy_label": "複製辨識原文",
+          "text": "good evening"
+        },
+        {
+          "key": "hist-source",
+          "title": "選取的文字",
+          "copy_label": "複製選取的文字",
+          "text": "selected source"
+        }
+      ],
+      "note": "由 Fixture speech model 辨識，由 Fixture language model 翻譯，用時 1.2 s",
+      "copy_text": "晚上好",
+      "can_reveal": true,
+      "retry": {
+        "available": true,
+        "wanted": false,
+        "active": false,
+        "label": "重新辨識",
+        "disabled": false,
+        "stage": "",
+        "stage_text": ""
+      },
+      "facts": [
+        {
+          "label": "時間",
+          "value": "1月2日 14:59"
+        },
+        {
+          "label": "目標語言",
+          "value": "簡體中文"
+        },
+        {
+          "label": "應用程式規則",
+          "value": "Fixture rule（網站）"
+        },
+        {
+          "label": "音效",
+          "value": "已濾除低頻嗡聲"
+        },
+        {
+          "label": "錄音",
+          "value": "7.5 s，送去辨識 2.5 s"
+        },
+        {
+          "label": "辨識",
+          "value": "850 ms"
+        },
+        {
+          "label": "翻譯中",
+          "value": "1.2 s"
+        },
+        {
+          "label": "總計",
+          "value": "2.4 s"
+        }
+      ]
+    }
+  }
+}

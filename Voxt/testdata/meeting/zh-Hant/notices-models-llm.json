@@ -1,0 +1,13 @@
+{
+  "name": "notices-models-llm",
+  "kind": "shell-notices",
+  "shell_notices": [
+    {
+      "id": "problem/models",
+      "severity": "warning",
+      "title": "沒有語言模型",
+      "body": "翻譯和提問需要它。沒有設定時，轉錄會直接輸入辨識原文。",
+      "action_label": "開啟 AI 與語音"
+    }
+  ]
+}

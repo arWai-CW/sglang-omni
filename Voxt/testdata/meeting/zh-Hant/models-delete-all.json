@@ -1,0 +1,366 @@
+{
+  "name": "models-delete-all",
+  "kind": "models",
+  "models": {
+    "asr": [
+      {
+        "key": "family-qwen3-asr",
+        "family_name": "Qwen3-ASR",
+        "languages": "30 種語言和 22 種中文方言，包括中文、英語、粵語、日語和韓語",
+        "rows": [
+          {
+            "id": "asr.accurate",
+            "kind": "asr",
+            "name": "Qwen3-ASR 1.7B (8bit)",
+            "default": true,
+            "installed": true,
+            "size_text": "佔用 2.5 GB",
+            "status_text": "已安裝",
+            "used": "用於轉錄、翻譯、提問、會議",
+            "family_text": "與 AudioSmith 共用",
+            "actions": [
+              {
+                "kind": "delete",
+                "model_id": "asr.accurate",
+                "label": "刪除",
+                "accessibility_label": "刪除 Qwen3-ASR 1.7B (8bit)…"
+              },
+              {
+                "kind": "assign",
+                "model_id": "asr.accurate",
+                "model_kind": "asr",
+                "label": "應用到",
+                "accessibility_label": "將 Qwen3-ASR 1.7B (8bit) 應用到功能"
+              }
+            ],
+            "draft": {
+              "model_id": "asr.accurate.draft",
+              "parent_id": "asr.accurate",
+              "help": "使用推測解碼：小的草稿模型（725.7 MB）先猜出幾個詞，再由語音辨識模型驗證，速度更快。需要先下載草稿模型。",
+              "installed": false,
+              "needs_download": false,
+              "size_text": "需下載 725.7 MB",
+              "on": false,
+              "switch_label": "",
+              "actions": [
+                {
+                  "kind": "download",
+                  "model_id": "asr.accurate.draft",
+                  "label": "下載",
+                  "accessibility_label": "下載 Qwen3-ASR 1.7B DFlash draft"
+                }
+              ]
+            }
+          },
+          {
+            "id": "asr.fast",
+            "kind": "asr",
+            "name": "Qwen3-ASR 0.6B (4bit)",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 712.8 MB",
+            "status_text": "未下載",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.fast",
+                "label": "下載",
+                "accessibility_label": "下載 Qwen3-ASR 0.6B (4bit)"
+              }
+            ]
+          },
+          {
+            "id": "asr.qwen3-6bit",
+            "kind": "asr",
+            "name": "Qwen3-ASR 1.7B (6bit)",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 2.0 GB",
+            "status_text": "未下載",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.qwen3-6bit",
+                "label": "下載",
+                "accessibility_label": "下載 Qwen3-ASR 1.7B (6bit)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "model-asr.moss",
+        "rows": [
+          {
+            "id": "asr.moss",
+            "kind": "asr",
+            "name": "MOSS-Transcribe-Diarize",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 1.8 GB",
+            "status_text": "未下載",
+            "languages": "中文和英語",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.moss",
+                "label": "下載",
+                "accessibility_label": "下載 MOSS-Transcribe-Diarize"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "family-whisper",
+        "family_name": "Whisper",
+        "languages": "約 100 種語言，包括中文、英語、粵語、日語和韓語",
+        "rows": [
+          {
+            "id": "asr.whisper-turbo",
+            "kind": "asr",
+            "name": "Whisper Large v3 Turbo",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 1.6 GB",
+            "status_text": "未下載",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.whisper-turbo",
+                "label": "下載",
+                "accessibility_label": "下載 Whisper Large v3 Turbo"
+              }
+            ]
+          },
+          {
+            "id": "asr.whisper-large",
+            "kind": "asr",
+            "name": "Whisper Large v3",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 3.1 GB",
+            "status_text": "未下載",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.whisper-large",
+                "label": "下載",
+                "accessibility_label": "下載 Whisper Large v3"
+              }
+            ]
+          },
+          {
+            "id": "asr.whisper-small",
+            "kind": "asr",
+            "name": "Whisper Small",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 481.3 MB",
+            "status_text": "未下載",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.whisper-small",
+                "label": "下載",
+                "accessibility_label": "下載 Whisper Small"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "model-asr.parakeet",
+        "rows": [
+          {
+            "id": "asr.parakeet",
+            "kind": "asr",
+            "name": "Parakeet TDT 0.6B v3",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 2.5 GB",
+            "status_text": "未下載",
+            "languages": "25 種歐洲語言，包括英語、德語、法語、西班牙語和俄語",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.parakeet",
+                "label": "下載",
+                "accessibility_label": "下載 Parakeet TDT 0.6B v3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "model-asr.sensevoice",
+        "rows": [
+          {
+            "id": "asr.sensevoice",
+            "kind": "asr",
+            "name": "SenseVoice Small",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 936.5 MB",
+            "status_text": "未下載",
+            "languages": "中文、粵語、英語、日語和韓語",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.sensevoice",
+                "label": "下載",
+                "accessibility_label": "下載 SenseVoice Small"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "model-asr.cohere",
+        "rows": [
+          {
+            "id": "asr.cohere",
+            "kind": "asr",
+            "name": "Cohere Transcribe 03-2026 (fp16)",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 4.1 GB",
+            "status_text": "未下載",
+            "languages": "14 種語言，包括中文、英語、日語和韓語",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.cohere",
+                "label": "下載",
+                "accessibility_label": "下載 Cohere Transcribe 03-2026 (fp16)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "model-asr.nemotron",
+        "rows": [
+          {
+            "id": "asr.nemotron",
+            "kind": "asr",
+            "name": "Nemotron 3.5 ASR 0.6B (8bit)",
+            "default": false,
+            "installed": false,
+            "size_text": "需下載 755.8 MB",
+            "status_text": "未下載",
+            "languages": "28 種語言，包括中文、英語、日語和韓語",
+            "actions": [
+              {
+                "kind": "download",
+                "model_id": "asr.nemotron",
+                "label": "下載",
+                "accessibility_label": "下載 Nemotron 3.5 ASR 0.6B (8bit)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "dictation": {
+      "key": "model-asr.system",
+      "rows": [
+        {
+          "id": "asr.system",
+          "kind": "asr",
+          "name": "系統聽寫",
+          "default": false,
+          "installed": false,
+          "size_text": "macOS 內建",
+          "status_text": "就緒",
+          "languages": "這台 Mac 可在本機辨識的 macOS 聽寫語言（系統設定 → 鍵盤 → 聽寫）",
+          "actions": [
+            {
+              "kind": "assign",
+              "model_id": "asr.system",
+              "model_kind": "asr",
+              "label": "應用到",
+              "accessibility_label": "將 系統聽寫 應用到功能"
+            }
+          ]
+        }
+      ]
+    },
+    "llm": [
+      {
+        "key": "model-llm.translate",
+        "rows": [
+          {
+            "id": "llm.translate",
+            "kind": "llm",
+            "name": "Hy-MT2 1.8B (Q4_K_M)",
+            "default": false,
+            "installed": true,
+            "size_text": "佔用 1.1 GB",
+            "status_text": "已安裝",
+            "languages": "33 種語言互譯，包括中文、英語、日語、韓語和粵語",
+            "actions": [
+              {
+                "kind": "delete",
+                "model_id": "llm.translate",
+                "label": "刪除",
+                "accessibility_label": "刪除 Hy-MT2 1.8B (Q4_K_M)…"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "show_llm": true,
+    "hidden": null,
+    "hidden_open": false,
+    "advanced": {
+      "open": false,
+      "locale": "zh-Hant",
+      "value": "",
+      "selection": "自動",
+      "options": [
+        {
+          "label": "自動",
+          "value": ""
+        },
+        {
+          "label": "5 分鐘",
+          "value": "5m"
+        },
+        {
+          "label": "15 分鐘",
+          "value": "15m"
+        },
+        {
+          "label": "30 分鐘",
+          "value": "30m"
+        },
+        {
+          "label": "1 小時",
+          "value": "1h"
+        },
+        {
+          "label": "直到結束 Voxt",
+          "value": "quit"
+        }
+      ]
+    },
+    "delete": {
+      "shared": {
+        "id": "asr.accurate",
+        "name": "Qwen3-ASR 1.7B (8bit)",
+        "for_all": true,
+        "remove_prompt": "從 Voxt 移除「Qwen3-ASR 1.7B (8bit)」？",
+        "remove_detail": "AudioSmith和Dicta 也在使用這個模型，檔案（2.5 GB）會保留在這台 Mac 上",
+        "all_prompt": "為所有 App 刪除「Qwen3-ASR 1.7B (8bit)」？",
+        "all_detail": "AudioSmith和Dicta 再次使用時需要重新下載（2.5 GB）"
+      }
+    },
+    "network": {
+      "open": false
+    },
+    "speech_context": "",
+    "speech_context_unused": false
+  }
+}

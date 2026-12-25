@@ -1,0 +1,103 @@
+{
+  "name": "settings-sglive-no-service",
+  "kind": "settings",
+  "settings": {
+    "open": true,
+    "path": "/sglive",
+    "shown_path": "/settings/sglive",
+    "sections": [
+      {
+        "id": "models",
+        "title": "AI 與語音",
+        "english": "Speech models AI services download delete install recognition"
+      },
+      {
+        "id": "general",
+        "title": "一般",
+        "english": "General language menu bar login"
+      },
+      {
+        "id": "shortcuts",
+        "title": "快捷鍵",
+        "english": "Shortcuts hotkeys keys fn"
+      },
+      {
+        "id": "languages",
+        "title": "語言",
+        "english": "Languages language Chinese English"
+      },
+      {
+        "id": "appearance",
+        "title": "外觀",
+        "english": "Appearance theme color palette transparency size sidebar overlay style position opacity corners recording pill"
+      },
+      {
+        "id": "audio",
+        "title": "麥克風與聲音",
+        "english": "Audio microphone input device sounds silence"
+      },
+      {
+        "id": "privacy",
+        "title": "隱私權",
+        "english": "Privacy history audio logs"
+      },
+      {
+        "id": "storage",
+        "title": "歷史與儲存",
+        "english": "Storage disk data folder reset"
+      },
+      {
+        "id": "permissions",
+        "title": "權限",
+        "english": "Permissions microphone accessibility privacy"
+      },
+      {
+        "id": "about",
+        "title": "診斷與關於",
+        "english": "Diagnostics about version bug report"
+      },
+      {
+        "id": "language-models",
+        "title": "AI 服務",
+        "english": "Language models services providers API"
+      },
+      {
+        "id": "transcribe",
+        "title": "轉錄",
+        "english": "Transcribe dictation shortcut AI polish review before inserting end word"
+      },
+      {
+        "id": "translate",
+        "title": "翻譯",
+        "english": "Translate shortcut target language review before inserting"
+      },
+      {
+        "id": "rewrite",
+        "title": "提問",
+        "english": "Ask rewrite shortcut review before inserting"
+      },
+      {
+        "id": "meetings",
+        "title": "會議",
+        "english": "Meetings speakers summary captions translation detect recording"
+      },
+      {
+        "id": "sglive",
+        "title": "SGLive",
+        "english": "SGLive voice control screen mouse keyboard microphone model shortcut"
+      }
+    ],
+    "sglive": {
+      "on": true,
+      "model": "選擇模型",
+      "key": {
+        "id": "sglive/0",
+        "label": "SGLive",
+        "text": "未設定"
+      },
+      "problems": null,
+      "status": "SGLive 未開啟",
+      "next": "請先選擇模型"
+    }
+  }
+}

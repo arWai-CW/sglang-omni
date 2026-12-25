@@ -1,0 +1,56 @@
+{
+  "name": "notes-shortcut-system-editing",
+  "kind": "notes",
+  "notes": {
+    "read": true,
+    "loading": false,
+    "error": "",
+    "count_label": "2 條筆記",
+    "rows": [
+      {
+        "meta": "來自 Slack，1 小時前",
+        "id": "note-2",
+        "text": "call Ana",
+        "time_text": "1 小時前",
+        "app_name": "Slack",
+        "copy_text": "複製：call Ana",
+        "edit_text": "編輯 call Ana",
+        "delete_text": "刪除 call Ana"
+      },
+      {
+        "meta": "2 小時前",
+        "id": "note-1",
+        "text": "buy milk",
+        "time_text": "2 小時前",
+        "app_name": "",
+        "copy_text": "複製：buy milk",
+        "edit_text": "編輯 buy milk",
+        "delete_text": "刪除 buy milk"
+      }
+    ],
+    "edit": {
+      "id": "",
+      "draft": "",
+      "saving": false
+    },
+    "shortcut": {
+      "page_hint": "在任意應用裡說出想法，Voxt 會記到這裡",
+      "keys": "Command+C",
+      "problems": [
+        "macOS 已把這組按鍵用於複製、貼上等編輯命令"
+      ],
+      "problem_codes": [
+        "system"
+      ],
+      "system_codes": [
+        "editing"
+      ],
+      "empty_hint": "選一個鍵，開始記筆記"
+    },
+    "empty_key": {
+      "id": "note/0",
+      "label": "筆記",
+      "text": "⌘C"
+    }
+  }
+}

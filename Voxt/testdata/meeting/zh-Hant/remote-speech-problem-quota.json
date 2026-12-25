@@ -1,0 +1,51 @@
+{
+  "name": "remote-speech-problem-quota",
+  "kind": "remote-dialog",
+  "remote_dialog": {
+    "open": true,
+    "kind": "asr",
+    "id": "fixture",
+    "account": "asr.fixture",
+    "name": "Fixture service",
+    "subtitle": "線上語音辨識，說完後辨識整段錄音",
+    "what": "你的錄音會發給 Fixture service 辨識",
+    "has_key_url": true,
+    "key": {
+      "info": "本機上的服務可不填。儲存在這台 Mac 的鑰匙圈裡。",
+      "placeholder": "已儲存：••••。貼上新的金鑰即可取代",
+      "has_saved": true
+    },
+    "endpoint": {
+      "info": "留空則使用服務自己的地址。只能用 https://，或指向本機的 http://。",
+      "placeholder": "https://…/v1"
+    },
+    "model_options": [
+      "fixture-model",
+      "other-model",
+      "其他模型…"
+    ],
+    "other_model": "其他模型…",
+    "can_test": true,
+    "test": {
+      "state": "failure",
+      "code": "quota",
+      "text": "失敗",
+      "long_text": "遠端服務拒絕了請求，可能是服務繁忙、帳戶餘額不足，或者這個帳戶沒有開通這個模型",
+      "tooltip": "遠端服務拒絕了請求，可能是服務繁忙、帳戶餘額不足，或者這個帳戶沒有開通這個模型\n\nredacted fixture detail",
+      "long_tooltip": "遠端服務拒絕了請求，可能是服務繁忙、帳戶餘額不足，或者這個帳戶沒有開通這個模型\n\nredacted fixture detail"
+    },
+    "show_remove": true,
+    "saving": false,
+    "unsaved": false,
+    "form": {
+      "model": "fixture-model",
+      "generation": {
+        "think": "開啟",
+        "format": "純文字",
+        "verbosity": "預設",
+        "usage": true,
+        "api": "Chat Completions"
+      }
+    }
+  }
+}

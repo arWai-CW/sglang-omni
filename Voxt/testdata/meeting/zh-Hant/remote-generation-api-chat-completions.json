@@ -1,0 +1,112 @@
+{
+  "name": "remote-generation-api-chat-completions",
+  "kind": "remote-dialog",
+  "remote_dialog": {
+    "open": true,
+    "kind": "llm",
+    "id": "fixture",
+    "account": "llm.fixture",
+    "name": "Fixture service",
+    "subtitle": "線上語言模型，使用 OpenAI 相容 API",
+    "what": "辨識出的文字和選取的文字會發送到下面地址的服務",
+    "has_key_url": true,
+    "key": {
+      "info": "本機上的服務可不填。儲存在這台 Mac 的鑰匙圈裡。",
+      "placeholder": "已儲存：••••。貼上新的金鑰即可取代",
+      "has_saved": true
+    },
+    "endpoint": {
+      "info": "任意 OpenAI 相容服務的 API 根地址，以 /v1 結尾。HTTP 會明文傳送 API Key 和文字。",
+      "placeholder": "https://…/v1"
+    },
+    "model_options": [
+      "fixture-model",
+      "other-model",
+      "其他模型…"
+    ],
+    "other_model": "其他模型…",
+    "generation": {
+      "think_options": [
+        {
+          "title": "預設",
+          "value": ""
+        },
+        {
+          "title": "關閉",
+          "value": "off"
+        },
+        {
+          "title": "開啟",
+          "value": "on"
+        },
+        {
+          "title": "推理強度",
+          "value": "effort"
+        },
+        {
+          "title": "預算",
+          "value": "budget"
+        }
+      ],
+      "thinking": "on",
+      "effort_options": [
+        {
+          "title": "無",
+          "value": "none"
+        },
+        {
+          "title": "極低",
+          "value": "minimal"
+        },
+        {
+          "title": "低",
+          "value": "low"
+        },
+        {
+          "title": "中",
+          "value": "medium"
+        },
+        {
+          "title": "高",
+          "value": "high"
+        },
+        {
+          "title": "超高",
+          "value": "xhigh"
+        },
+        {
+          "title": "最高",
+          "value": "max"
+        }
+      ],
+      "effort_selection": "無",
+      "short_under_placeholder": "200",
+      "show_extra_body": true,
+      "extra_body_example": "{\"options\": {\"num_ctx\": 8192}}",
+      "form": {
+        "think": "開啟",
+        "format": "純文字",
+        "verbosity": "預設",
+        "usage": true,
+        "api": "Chat Completions"
+      }
+    },
+    "can_test": true,
+    "test": {
+      "state": "empty"
+    },
+    "show_remove": true,
+    "saving": false,
+    "unsaved": false,
+    "form": {
+      "model": "fixture-model",
+      "generation": {
+        "think": "開啟",
+        "format": "純文字",
+        "verbosity": "預設",
+        "usage": true,
+        "api": "Chat Completions"
+      }
+    }
+  }
+}

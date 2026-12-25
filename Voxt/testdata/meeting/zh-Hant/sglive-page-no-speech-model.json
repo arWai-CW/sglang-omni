@@ -1,0 +1,23 @@
+{
+  "name": "sglive-page-no-speech-model",
+  "kind": "sglive-page",
+  "sglive_page": {
+    "status": "SGLive 未開啟",
+    "problem": "SGLive 需要語音辨識模型才能聽你說話。請到「設定 › AI 與語音」下載一個，或設定線上服務。",
+    "first": {
+      "label": "開啟 AI 與語音",
+      "action": "models"
+    },
+    "key": {
+      "id": "sglive/0",
+      "label": "SGLive",
+      "text": "未設定"
+    },
+    "model": "OpenAI · gpt-4.1",
+    "examples": [
+      "「開啟 Safari，查一下杭州的天氣」",
+      "「新增一條備忘錄，寫三個晚飯的主意」",
+      "「開啟下載資料夾裡最新的 PDF」"
+    ]
+  }
+}

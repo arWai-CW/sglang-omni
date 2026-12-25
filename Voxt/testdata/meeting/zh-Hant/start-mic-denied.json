@@ -1,0 +1,8 @@
+{
+  "name": "start-mic-denied",
+  "kind": "start",
+  "start": {
+    "code": "meeting.mic.unavailable",
+    "text": "無法錄製麥克風。請在「系統設定 → 隱私權與安全性 → 麥克風」裡允許 Voxt。"
+  }
+}

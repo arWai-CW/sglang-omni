@@ -1,0 +1,45 @@
+{
+  "name": "notes-edit-saving",
+  "kind": "notes",
+  "notes": {
+    "read": true,
+    "loading": false,
+    "error": "",
+    "count_label": "2 條筆記",
+    "rows": [
+      {
+        "meta": "來自 Slack，1 小時前",
+        "id": "note-2",
+        "text": "call Ana",
+        "time_text": "1 小時前",
+        "app_name": "Slack",
+        "copy_text": "複製：call Ana",
+        "edit_text": "編輯 call Ana",
+        "delete_text": "刪除 call Ana"
+      },
+      {
+        "meta": "2 小時前",
+        "id": "note-1",
+        "text": "buy milk",
+        "time_text": "2 小時前",
+        "app_name": "",
+        "copy_text": "複製：buy milk",
+        "edit_text": "編輯 buy milk",
+        "delete_text": "刪除 buy milk"
+      }
+    ],
+    "edit": {
+      "id": "note-2",
+      "draft": "call Ana tomorrow",
+      "saving": true
+    },
+    "shortcut": {
+      "page_hint": "在任意應用裡按 右 ⌘，說出想法，Voxt 會記到這裡",
+      "keys": "RightCommand",
+      "problems": null,
+      "problem_codes": null,
+      "system_codes": null,
+      "empty_hint": "按 右 ⌘ 開始記筆記"
+    }
+  }
+}

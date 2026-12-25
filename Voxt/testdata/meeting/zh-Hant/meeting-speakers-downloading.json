@@ -1,0 +1,156 @@
+{
+  "name": "meeting-speakers-downloading",
+  "kind": "meeting-settings",
+  "meeting_settings": {
+    "detect_meetings": true,
+    "auto_start": false,
+    "offer_captions": true,
+    "hide_from_sharing": true,
+    "asr_options": [
+      {
+        "code": "",
+        "label": "自動（現在用：Fixture Speech One）"
+      },
+      {
+        "code": "fixture-speech-one",
+        "label": "Fixture Speech One"
+      },
+      {
+        "code": "fixture-speech-two",
+        "label": "Fixture Speech Two"
+      }
+    ],
+    "asr_selected": "Fixture Speech Two",
+    "asr_disabled": false,
+    "llm_options": [
+      {
+        "code": "",
+        "label": "自動"
+      },
+      {
+        "code": "fixture-language-one",
+        "label": "Fixture Language One"
+      },
+      {
+        "code": "fixture-language-two",
+        "label": "Fixture Language Two"
+      }
+    ],
+    "llm_selected": "Fixture Language Two",
+    "no_llm": false,
+    "correction_style": "1. Fix what recognition got wrong, from the context of the meeting: words and characters that sound like the right ones, misheard names, product names and terms (write the glossary's terms as it gives them), and the punctuation.\n2. Drop only filler sounds (um, uh, 嗯, 呃) and a single word stuttered on the spot (\"I I I\" becomes \"I\"). Keep every other word as it was said, in the language it was said in, even when it looks redundant: repeated words and phrases, false starts, and the words a speaker takes back (\"ten, no, twenty\" stays as it is). Leave numbers in the form recognition wrote them, words or digits. Do not rewrite, shorten, summarize, translate, merge, split, reorder or add anything.\n3. Leave a word you cannot make out as it is.",
+    "correction_style_reset_disabled": true,
+    "speakers": {
+      "value": "邊說邊標",
+      "options": [
+        {
+          "label": "關閉",
+          "value": "off",
+          "custom": false
+        },
+        {
+          "label": "邊說邊標",
+          "value": "live",
+          "custom": false
+        },
+        {
+          "label": "會後標",
+          "value": "after",
+          "custom": false
+        }
+      ],
+      "disabled": false
+    },
+    "speaker_model": {
+      "note": "正在下載說話人模型… 42%",
+      "downloading": true
+    },
+    "spoken": {
+      "value": "英語（English）",
+      "options": [
+        {
+          "label": "與你常說的語言相同（中文）",
+          "value": "",
+          "custom": false
+        },
+        {
+          "label": "中文",
+          "value": "zh",
+          "custom": false
+        },
+        {
+          "label": "英語（English）",
+          "value": "en",
+          "custom": false
+        },
+        {
+          "label": "日語（日本語）",
+          "value": "ja",
+          "custom": false
+        },
+        {
+          "label": "韓語（한국어）",
+          "value": "ko",
+          "custom": false
+        },
+        {
+          "label": "粵語",
+          "value": "yue",
+          "custom": false
+        },
+        {
+          "label": "法語（Français）",
+          "value": "fr",
+          "custom": false
+        },
+        {
+          "label": "德語（Deutsch）",
+          "value": "de",
+          "custom": false
+        },
+        {
+          "label": "西班牙語（Español）",
+          "value": "es",
+          "custom": false
+        },
+        {
+          "label": "葡萄牙語（Português）",
+          "value": "pt",
+          "custom": false
+        },
+        {
+          "label": "俄語（Русский）",
+          "value": "ru",
+          "custom": false
+        },
+        {
+          "label": "意大利語（Italiano）",
+          "value": "it",
+          "custom": false
+        },
+        {
+          "label": "越南語（Tiếng Việt）",
+          "value": "vi",
+          "custom": false
+        },
+        {
+          "label": "泰語（ไทย）",
+          "value": "th",
+          "custom": false
+        },
+        {
+          "label": "印度尼西亞語（Indonesia）",
+          "value": "id",
+          "custom": false
+        },
+        {
+          "label": "阿拉伯語（العربية）",
+          "value": "ar",
+          "custom": false
+        }
+      ],
+      "disabled": false,
+      "note": "整場會議都用一種語言時再選"
+    }
+  }
+}

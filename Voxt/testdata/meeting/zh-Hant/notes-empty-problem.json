@@ -1,0 +1,35 @@
+{
+  "name": "notes-empty-problem",
+  "kind": "notes",
+  "notes": {
+    "read": true,
+    "loading": false,
+    "error": "",
+    "count_label": "",
+    "rows": [],
+    "edit": {
+      "id": "",
+      "draft": "",
+      "saving": false
+    },
+    "shortcut": {
+      "page_hint": "在任意應用裡說出想法，Voxt 會記到這裡",
+      "keys": "Command+Space",
+      "problems": [
+        "macOS 已把這組按鍵用於聚焦搜尋"
+      ],
+      "problem_codes": [
+        "system"
+      ],
+      "system_codes": [
+        "spotlight"
+      ],
+      "empty_hint": "選一個鍵，開始記筆記"
+    },
+    "empty_key": {
+      "id": "note/0",
+      "label": "筆記",
+      "text": "⌘空格"
+    }
+  }
+}

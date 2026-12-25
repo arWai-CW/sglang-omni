@@ -1,0 +1,82 @@
+{
+  "name": "more-preset-option",
+  "kind": "onboarding",
+  "onboarding": {
+    "open": true,
+    "step": 6,
+    "step_titles": [
+      "歡迎",
+      "權限",
+      "模型",
+      "轉錄",
+      "翻譯",
+      "提問",
+      "更多"
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "title": "更多功能",
+    "subtitle": "快去試試 Voxt 吧。下面兩項能讓它更順手。",
+    "recording": false,
+    "more": {
+      "preset_options": [
+        {
+          "id": "option",
+          "label": "右 ⌥（預設）"
+        },
+        {
+          "id": "fn",
+          "label": "fn（和 Auralink 相同）"
+        },
+        {
+          "id": "command",
+          "label": "右 ⌘ 組合"
+        },
+        {
+          "id": "mouseMiddle",
+          "label": "鼠標中鍵 + fn ⇧"
+        }
+      ],
+      "preset_selected": "右 ⌥（預設）",
+      "preset_about": "右 ⌥：單手就能按，是 Voxt 的預設方案。fn 是地球鍵或與 Auralink 共用時，選它更合適。",
+      "preset_warnings": null,
+      "shortcuts": [
+        {
+          "title": "轉錄",
+          "keys": "右 ⌥",
+          "problems": null
+        },
+        {
+          "title": "翻譯",
+          "keys": "右 ⌥ ⇧",
+          "problems": null
+        },
+        {
+          "title": "提問",
+          "keys": "⌃ 右 ⌥",
+          "problems": null
+        },
+        {
+          "title": "貼上最近結果",
+          "keys": "⌃⌥V",
+          "problems": null
+        }
+      ]
+    },
+    "footer": {
+      "mode": "finish",
+      "busy": false,
+      "back": true,
+      "continue_label": "開始使用 Voxt",
+      "continue_tooltip": "",
+      "continue_disabled": false
+    }
+  }
+}

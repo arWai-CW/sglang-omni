@@ -1,0 +1,20 @@
+{
+  "name": "sglive-page-permission",
+  "kind": "sglive-page",
+  "sglive_page": {
+    "status": "SGLive 未開啟",
+    "problem": "Fixture: Screen Recording is missing.",
+    "permission_url": "x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture",
+    "key": {
+      "id": "sglive/0",
+      "label": "SGLive",
+      "text": "⌃⌥S"
+    },
+    "model": "OpenAI · gpt-4.1",
+    "examples": [
+      "「開啟 Safari，查一下杭州的天氣」",
+      "「新增一條備忘錄，寫三個晚飯的主意」",
+      "「開啟下載資料夾裡最新的 PDF」"
+    ]
+  }
+}

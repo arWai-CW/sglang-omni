@@ -1,0 +1,73 @@
+{
+  "name": "models-runtime-mlx",
+  "kind": "models",
+  "models": {
+    "asr": null,
+    "llm": [
+      {
+        "key": "model-llm.balanced",
+        "rows": [
+          {
+            "id": "llm.balanced",
+            "kind": "llm",
+            "name": "Qwen3.5 4B OptiQ (4bit)",
+            "default": false,
+            "installed": true,
+            "size_text": "佔用 3.3 GB",
+            "status_text": "已安裝",
+            "languages": "200 多種語言，中文和英語效果最好",
+            "actions": [
+              {
+                "kind": "delete",
+                "model_id": "llm.balanced",
+                "label": "刪除",
+                "accessibility_label": "刪除 Qwen3.5 4B OptiQ (4bit)…"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "show_llm": true,
+    "hidden": null,
+    "hidden_open": false,
+    "advanced": {
+      "open": false,
+      "locale": "zh-Hant",
+      "value": "",
+      "selection": "自動",
+      "options": [
+        {
+          "label": "自動",
+          "value": ""
+        },
+        {
+          "label": "5 分鐘",
+          "value": "5m"
+        },
+        {
+          "label": "15 分鐘",
+          "value": "15m"
+        },
+        {
+          "label": "30 分鐘",
+          "value": "30m"
+        },
+        {
+          "label": "1 小時",
+          "value": "1h"
+        },
+        {
+          "label": "直到結束 Voxt",
+          "value": "quit"
+        }
+      ]
+    },
+    "delete": {},
+    "network": {
+      "open": false
+    },
+    "speech_context": "",
+    "speech_context_unused": false
+  }
+}

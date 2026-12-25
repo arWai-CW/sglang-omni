@@ -1,0 +1,157 @@
+{
+  "name": "settings-appearance-transparent",
+  "kind": "settings",
+  "settings": {
+    "open": true,
+    "path": "/appearance",
+    "shown_path": "/settings/appearance",
+    "sections": [
+      {
+        "id": "models",
+        "title": "AI 與語音",
+        "english": "Speech models AI services download delete install recognition"
+      },
+      {
+        "id": "general",
+        "title": "一般",
+        "english": "General language menu bar login"
+      },
+      {
+        "id": "shortcuts",
+        "title": "快捷鍵",
+        "english": "Shortcuts hotkeys keys fn"
+      },
+      {
+        "id": "languages",
+        "title": "語言",
+        "english": "Languages language Chinese English"
+      },
+      {
+        "id": "appearance",
+        "title": "外觀",
+        "english": "Appearance theme color palette transparency size sidebar overlay style position opacity corners recording pill"
+      },
+      {
+        "id": "audio",
+        "title": "麥克風與聲音",
+        "english": "Audio microphone input device sounds silence"
+      },
+      {
+        "id": "privacy",
+        "title": "隱私權",
+        "english": "Privacy history audio logs"
+      },
+      {
+        "id": "storage",
+        "title": "歷史與儲存",
+        "english": "Storage disk data folder reset"
+      },
+      {
+        "id": "permissions",
+        "title": "權限",
+        "english": "Permissions microphone accessibility privacy"
+      },
+      {
+        "id": "about",
+        "title": "診斷與關於",
+        "english": "Diagnostics about version bug report"
+      },
+      {
+        "id": "language-models",
+        "title": "AI 服務",
+        "english": "Language models services providers API"
+      },
+      {
+        "id": "transcribe",
+        "title": "轉錄",
+        "english": "Transcribe dictation shortcut AI polish review before inserting end word"
+      },
+      {
+        "id": "translate",
+        "title": "翻譯",
+        "english": "Translate shortcut target language review before inserting"
+      },
+      {
+        "id": "rewrite",
+        "title": "提問",
+        "english": "Ask rewrite shortcut review before inserting"
+      },
+      {
+        "id": "meetings",
+        "title": "會議",
+        "english": "Meetings speakers summary captions translation detect recording"
+      }
+    ],
+    "overlay": {
+      "position": 1,
+      "position_options": [
+        "底部",
+        "頂部"
+      ],
+      "opacity": 0.8,
+      "radius": 16,
+      "margin": 152,
+      "show_time": false,
+      "live_text": true,
+      "live_layout": 1,
+      "live_layout_options": [
+        "單行",
+        "多行"
+      ],
+      "colors": 0,
+      "colors_options": [
+        "跟隨外觀",
+        "淺色",
+        "深色"
+      ],
+      "align": 0,
+      "align_options": [
+        "居中",
+        "靠左"
+      ],
+      "palette": "#b25280"
+    },
+    "appearance": {
+      "theme": 3,
+      "theme_options": [
+        "自動",
+        "淺色",
+        "深色",
+        "半透明"
+      ],
+      "theme_values": [
+        "system",
+        "light",
+        "dark",
+        "transparent"
+      ],
+      "scale": 1,
+      "scale_options": [
+        "90%",
+        "100%",
+        "110%",
+        "125%"
+      ],
+      "scale_values": [
+        0.9,
+        1,
+        1.1,
+        1.25
+      ],
+      "font": 0,
+      "font_options": [
+        "無襯線",
+        "襯線",
+        "等寬"
+      ],
+      "font_values": [
+        "",
+        "serif",
+        "mono"
+      ],
+      "reduce_motion": false,
+      "palette": "#b25280",
+      "default_palette": "#0d9384"
+    }
+  }
+}

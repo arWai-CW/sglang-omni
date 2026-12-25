@@ -1,0 +1,73 @@
+{
+  "name": "models-runtime-gguf",
+  "kind": "models",
+  "models": {
+    "asr": null,
+    "llm": [
+      {
+        "key": "model-llm.translate",
+        "rows": [
+          {
+            "id": "llm.translate",
+            "kind": "llm",
+            "name": "Hy-MT2 1.8B (Q4_K_M)",
+            "default": false,
+            "installed": true,
+            "size_text": "佔用 1.1 GB",
+            "status_text": "已安裝",
+            "languages": "33 種語言互譯，包括中文、英語、日語、韓語和粵語",
+            "actions": [
+              {
+                "kind": "delete",
+                "model_id": "llm.translate",
+                "label": "刪除",
+                "accessibility_label": "刪除 Hy-MT2 1.8B (Q4_K_M)…"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "show_llm": true,
+    "hidden": null,
+    "hidden_open": false,
+    "advanced": {
+      "open": false,
+      "locale": "zh-Hant",
+      "value": "",
+      "selection": "自動",
+      "options": [
+        {
+          "label": "自動",
+          "value": ""
+        },
+        {
+          "label": "5 分鐘",
+          "value": "5m"
+        },
+        {
+          "label": "15 分鐘",
+          "value": "15m"
+        },
+        {
+          "label": "30 分鐘",
+          "value": "30m"
+        },
+        {
+          "label": "1 小時",
+          "value": "1h"
+        },
+        {
+          "label": "直到結束 Voxt",
+          "value": "quit"
+        }
+      ]
+    },
+    "delete": {},
+    "network": {
+      "open": false
+    },
+    "speech_context": "",
+    "speech_context_unused": false
+  }
+}

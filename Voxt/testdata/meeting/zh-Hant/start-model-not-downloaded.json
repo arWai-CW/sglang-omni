@@ -1,0 +1,8 @@
+{
+  "name": "start-model-not-downloaded",
+  "kind": "start",
+  "start": {
+    "code": "meeting.model.not_downloaded",
+    "text": "會議用的語音辨識模型還沒下載，請在「設定 › AI 與語音」裡下載"
+  }
+}

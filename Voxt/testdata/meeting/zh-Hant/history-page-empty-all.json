@@ -1,0 +1,27 @@
+{
+  "name": "history-page-empty-all",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [],
+    "empty": {
+      "search": false,
+      "kind": "",
+      "title": "還沒有歷史紀錄",
+      "body": "轉錄、翻譯和回答的結果都會顯示在這裡",
+      "action_label": "設定轉錄"
+    }
+  }
+}

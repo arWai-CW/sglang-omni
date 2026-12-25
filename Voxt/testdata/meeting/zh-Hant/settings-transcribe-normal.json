@@ -1,0 +1,242 @@
+{
+  "name": "settings-transcribe-normal",
+  "kind": "settings",
+  "settings": {
+    "open": true,
+    "path": "/transcribe",
+    "shown_path": "/settings/transcribe",
+    "sections": [
+      {
+        "id": "models",
+        "title": "AI 與語音",
+        "english": "Speech models AI services download delete install recognition"
+      },
+      {
+        "id": "general",
+        "title": "一般",
+        "english": "General language menu bar login"
+      },
+      {
+        "id": "shortcuts",
+        "title": "快捷鍵",
+        "english": "Shortcuts hotkeys keys fn"
+      },
+      {
+        "id": "languages",
+        "title": "語言",
+        "english": "Languages language Chinese English"
+      },
+      {
+        "id": "appearance",
+        "title": "外觀",
+        "english": "Appearance theme color palette transparency size sidebar overlay style position opacity corners recording pill"
+      },
+      {
+        "id": "audio",
+        "title": "麥克風與聲音",
+        "english": "Audio microphone input device sounds silence"
+      },
+      {
+        "id": "privacy",
+        "title": "隱私權",
+        "english": "Privacy history audio logs"
+      },
+      {
+        "id": "storage",
+        "title": "歷史與儲存",
+        "english": "Storage disk data folder reset"
+      },
+      {
+        "id": "permissions",
+        "title": "權限",
+        "english": "Permissions microphone accessibility privacy"
+      },
+      {
+        "id": "about",
+        "title": "診斷與關於",
+        "english": "Diagnostics about version bug report"
+      },
+      {
+        "id": "language-models",
+        "title": "AI 服務",
+        "english": "Language models services providers API"
+      },
+      {
+        "id": "transcribe",
+        "title": "轉錄",
+        "english": "Transcribe dictation shortcut AI polish review before inserting end word"
+      },
+      {
+        "id": "translate",
+        "title": "翻譯",
+        "english": "Translate shortcut target language review before inserting"
+      },
+      {
+        "id": "rewrite",
+        "title": "提問",
+        "english": "Ask rewrite shortcut review before inserting"
+      },
+      {
+        "id": "meetings",
+        "title": "會議",
+        "english": "Meetings speakers summary captions translation detect recording"
+      }
+    ],
+    "feature": {
+      "hints": true,
+      "feature": "transcribe",
+      "prefix": "tr",
+      "title": "轉錄",
+      "caption": "說話，文字輸入到光標處",
+      "shortcuts": {
+        "prefix": "tr",
+        "no_tap_notice": "沒有輔助使用權限時，只能用 ⌃⌥空格 這類組合鍵。fn、單個變更鍵、連按兩下和長按都需要這個權限。",
+        "hotkeys_installed": false
+      },
+      "models": {
+        "prefix": "tr",
+        "before": [
+          {
+            "key": "tr-no-asr",
+            "text": "轉錄需要語音辨識模型",
+            "note": "下載一個，你的聲音就不會離開這台裝置",
+            "warning": true,
+            "action": "models",
+            "action_label": "選擇模型…"
+          }
+        ],
+        "after": [
+          {
+            "key": "tr-no-llm",
+            "text": "按聽到的內容輸入",
+            "note": "連線 AI 服務後，可以去掉語氣詞和說錯重來的部分",
+            "warning": false,
+            "action": "language",
+            "action_label": "設定…"
+          }
+        ],
+        "asr_label": "轉錄使用的語音辨識模型",
+        "llm_label": "轉錄用的 AI 服務",
+        "asr": {
+          "value": "自動",
+          "options": [
+            {
+              "label": "自動",
+              "value": "",
+              "custom": false
+            }
+          ],
+          "disabled": true
+        },
+        "llm": {
+          "value": "自動",
+          "options": [
+            {
+              "label": "自動",
+              "value": "",
+              "custom": false
+            }
+          ],
+          "disabled": true
+        },
+        "cleanup": {
+          "enhance": true,
+          "cleanup": true,
+          "structure": false,
+          "when": {
+            "value": "最快",
+            "options": [
+              {
+                "label": "最快",
+                "value": "ahead",
+                "custom": false,
+                "note": "停下就有結果。每次停頓都會發送全文，請求最多。"
+              },
+              {
+                "label": "均衡",
+                "value": "turns",
+                "custom": false,
+                "note": "每說完一句就傳送。請求較少，結果稍晚一點。"
+              },
+              {
+                "label": "停止後",
+                "value": "stop",
+                "custom": false,
+                "note": "停止後只發一次請求。整理效果最好，請求最少，但等得最久。"
+              }
+            ],
+            "disabled": false
+          }
+        },
+        "asr_status": {
+          "key": "tr-asr-model",
+          "text": "Qwen3-ASR 1.7B (8bit)，需下載 3.2 GB",
+          "model_id": "asr.accurate",
+          "actions": [
+            {
+              "kind": "download",
+              "model_id": "asr.accurate",
+              "label": "下載",
+              "accessibility_label": "下載 Qwen3-ASR 1.7B (8bit)"
+            }
+          ]
+        }
+      },
+      "prompt": {
+        "target_warning": false,
+        "cleanup": false,
+        "card": {
+          "show": false,
+          "size": 0
+        }
+      },
+      "demo": {
+        "from": "嗯那個週二的設計評審改到週四下午 3 點",
+        "to": "嗯那個週二的設計評審改到週四下午 3 點"
+      },
+      "lab_note": "你說的話，輸入到光標處"
+    },
+    "choice": {
+      "feature": "transcribe",
+      "asr": {
+        "value": "自動",
+        "options": [
+          {
+            "label": "自動",
+            "value": "",
+            "custom": false
+          }
+        ],
+        "disabled": true
+      },
+      "llm": {
+        "value": "自動",
+        "options": [
+          {
+            "label": "自動",
+            "value": "",
+            "custom": false
+          }
+        ],
+        "disabled": true
+      },
+      "asr_label": "轉錄使用的語音辨識模型",
+      "llm_label": "轉錄用的 AI 服務",
+      "problems": [
+        {
+          "key": "tr-asr-model",
+          "text": "Qwen3-ASR 1.7B (8bit)，需下載 3.2 GB",
+          "model_id": "asr.accurate",
+          "actions": [
+            {
+              "kind": "download",
+              "model_id": "asr.accurate",
+              "label": "下載",
+              "accessibility_label": "下載 Qwen3-ASR 1.7B (8bit)"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

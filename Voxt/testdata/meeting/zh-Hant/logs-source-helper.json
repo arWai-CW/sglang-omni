@@ -1,0 +1,44 @@
+{
+  "name": "logs-source-helper",
+  "kind": "shell-logs",
+  "shell_logs": {
+    "lines": [
+      {
+        "seq": 4,
+        "time": "09:30:03",
+        "source": "helper",
+        "message": "line 4: an error",
+        "level": "error"
+      },
+      {
+        "seq": 2,
+        "time": "09:30:01",
+        "source": "helper",
+        "message": "line 2: the helper said hello",
+        "level": "info"
+      }
+    ],
+    "count": "2 行",
+    "sources": [
+      {
+        "code": "",
+        "label": "全部來源"
+      },
+      {
+        "code": "app",
+        "label": "App"
+      },
+      {
+        "code": "helper",
+        "label": "輔助程序"
+      },
+      {
+        "code": "dictionary",
+        "label": "詞典"
+      }
+    ],
+    "source": "輔助程序",
+    "query": "",
+    "log_file": false
+  }
+}

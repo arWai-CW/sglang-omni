@@ -1,0 +1,228 @@
+{
+  "name": "settings-audio-source-none",
+  "kind": "settings",
+  "settings": {
+    "open": true,
+    "path": "/audio",
+    "shown_path": "/settings/audio",
+    "sections": [
+      {
+        "id": "models",
+        "title": "AI 與語音",
+        "english": "Speech models AI services download delete install recognition"
+      },
+      {
+        "id": "general",
+        "title": "一般",
+        "english": "General language menu bar login"
+      },
+      {
+        "id": "shortcuts",
+        "title": "快捷鍵",
+        "english": "Shortcuts hotkeys keys fn"
+      },
+      {
+        "id": "languages",
+        "title": "語言",
+        "english": "Languages language Chinese English"
+      },
+      {
+        "id": "appearance",
+        "title": "外觀",
+        "english": "Appearance theme color palette transparency size sidebar overlay style position opacity corners recording pill"
+      },
+      {
+        "id": "audio",
+        "title": "麥克風與聲音",
+        "english": "Audio microphone input device sounds silence"
+      },
+      {
+        "id": "privacy",
+        "title": "隱私權",
+        "english": "Privacy history audio logs"
+      },
+      {
+        "id": "storage",
+        "title": "歷史與儲存",
+        "english": "Storage disk data folder reset"
+      },
+      {
+        "id": "permissions",
+        "title": "權限",
+        "english": "Permissions microphone accessibility privacy"
+      },
+      {
+        "id": "about",
+        "title": "診斷與關於",
+        "english": "Diagnostics about version bug report"
+      },
+      {
+        "id": "language-models",
+        "title": "AI 服務",
+        "english": "Language models services providers API"
+      },
+      {
+        "id": "transcribe",
+        "title": "轉錄",
+        "english": "Transcribe dictation shortcut AI polish review before inserting end word"
+      },
+      {
+        "id": "translate",
+        "title": "翻譯",
+        "english": "Translate shortcut target language review before inserting"
+      },
+      {
+        "id": "rewrite",
+        "title": "提問",
+        "english": "Ask rewrite shortcut review before inserting"
+      },
+      {
+        "id": "meetings",
+        "title": "會議",
+        "english": "Meetings speakers summary captions translation detect recording"
+      }
+    ],
+    "audio": {
+      "helper_ready": true,
+      "devices_read": true,
+      "devices_loading": false,
+      "devices_error": "",
+      "devices": [
+        {
+          "id": "fixture-mic-primary",
+          "name": "Fixture Primary Microphone",
+          "notes": "正在使用、系統預設",
+          "in_use": true,
+          "present": true
+        },
+        {
+          "id": "fixture-mic-secondary",
+          "name": "Fixture Secondary Microphone",
+          "notes": "",
+          "in_use": false,
+          "present": true
+        }
+      ],
+      "other_devices": [
+        {
+          "id": "fixture-mic-other",
+          "name": "Fixture Other Microphone",
+          "notes": "",
+          "in_use": false,
+          "present": true
+        }
+      ],
+      "skip_silence": true,
+      "clean_sound": true,
+      "live_result": true,
+      "upload_mb": 12,
+      "max_minutes": 30,
+      "mute_output": true,
+      "sounds": {
+        "source_options": [
+          "內建",
+          "系統",
+          "無"
+        ],
+        "source_values": [
+          "built-in",
+          "system",
+          "none"
+        ],
+        "source_index": 2,
+        "source_id": "none",
+        "pairs": [
+          {
+            "start": "pebble",
+            "stop": "nib",
+            "name": "輕柔",
+            "sounds": "卵石 → 笔尖",
+            "play_label": "試聽「輕柔」",
+            "chosen": true,
+            "playing": false,
+            "remaining": 0
+          },
+          {
+            "start": "soft-kalimba-start",
+            "stop": "soft-kalimba-stop",
+            "name": "卡林巴",
+            "sounds": "拇指琴，拨动金属簧片",
+            "play_label": "試聽「卡林巴」",
+            "chosen": false,
+            "playing": false,
+            "remaining": 0
+          },
+          {
+            "start": "soft-wood-start",
+            "stop": "soft-wood-stop",
+            "name": "木琴",
+            "sounds": "软槌敲木条",
+            "play_label": "試聽「木琴」",
+            "chosen": false,
+            "playing": false,
+            "remaining": 0
+          },
+          {
+            "start": "soft-vibes-start",
+            "stop": "soft-vibes-stop",
+            "name": "顫音琴",
+            "sounds": "毛线槌，带轻微颤动",
+            "play_label": "試聽「顫音琴」",
+            "chosen": false,
+            "playing": false,
+            "remaining": 0
+          },
+          {
+            "start": "tally",
+            "stop": "wrap",
+            "name": "嘀聲",
+            "sounds": "开录 → 收工",
+            "play_label": "試聽「嘀聲」",
+            "chosen": false,
+            "playing": false,
+            "remaining": 0
+          }
+        ],
+        "system_cues": [
+          {
+            "event_id": "record.start",
+            "label": "開始錄音時",
+            "select_label": "開始提示音",
+            "options": [
+              "無",
+              "Fixture Pop",
+              "Fixture Tink"
+            ],
+            "values": [
+              "none",
+              "system:Fixture Pop",
+              "system:Fixture Tink"
+            ],
+            "selected": "無",
+            "try_label": "試聽開始提示音",
+            "try_accent": false
+          },
+          {
+            "event_id": "record.stop",
+            "label": "停止錄音時",
+            "select_label": "停止提示音",
+            "options": [
+              "無",
+              "Fixture Pop",
+              "Fixture Tink"
+            ],
+            "values": [
+              "none",
+              "system:Fixture Pop",
+              "system:Fixture Tink"
+            ],
+            "selected": "無",
+            "try_label": "試聽停止提示音",
+            "try_accent": false
+          }
+        ],
+        "volume": 70
+      }
+    }
+  }
+}

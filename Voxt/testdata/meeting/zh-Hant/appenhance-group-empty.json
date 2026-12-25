@@ -1,0 +1,103 @@
+{
+  "name": "appenhance-group-empty",
+  "kind": "appenhance",
+  "appenhance": {
+    "enabled": true,
+    "enabled_text": "已開啟",
+    "selected": "g-empty",
+    "groups": [
+      {
+        "id": "g-empty",
+        "name": "未命名",
+        "summary": "還沒有應用",
+        "enabled": false,
+        "selected": true,
+        "matches": false
+      }
+    ],
+    "detail": {
+      "id": "g-empty",
+      "name": "",
+      "enabled": false,
+      "prompt": "",
+      "features": [
+        {
+          "id": "transcribe",
+          "label": "轉錄",
+          "checked": false
+        },
+        {
+          "id": "translate",
+          "label": "翻譯",
+          "checked": false
+        },
+        {
+          "id": "rewrite",
+          "label": "提問",
+          "checked": false
+        }
+      ],
+      "apps": [],
+      "urls": [],
+      "url_input": "",
+      "auto_key": {
+        "options": [
+          {
+            "label": "不按鍵",
+            "value": ""
+          },
+          {
+            "label": "回車",
+            "value": "Return"
+          },
+          {
+            "label": "⌘回車",
+            "value": "Command+Return"
+          },
+          {
+            "label": "⇧回車",
+            "value": "Shift+Return"
+          },
+          {
+            "label": "⌃回車",
+            "value": "Control+Return"
+          },
+          {
+            "label": "⌥回車",
+            "value": "Option+Return"
+          },
+          {
+            "label": "自訂…",
+            "value": ""
+          }
+        ],
+        "value": "",
+        "current_label": "不按鍵",
+        "custom_label": "自訂…",
+        "custom": false,
+        "text": ""
+      },
+      "title": "未命名",
+      "where": "還沒有應用",
+      "use": "還沒有功能",
+      "facts": [
+        {
+          "name": "指令",
+          "text": "無"
+        },
+        {
+          "name": "用於",
+          "text": "還沒有功能"
+        },
+        {
+          "name": "然後按",
+          "text": "不按鍵"
+        },
+        {
+          "name": "規則",
+          "text": "已關閉"
+        }
+      ]
+    }
+  }
+}

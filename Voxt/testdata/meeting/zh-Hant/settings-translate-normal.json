@@ -1,0 +1,368 @@
+{
+  "name": "settings-translate-normal",
+  "kind": "settings",
+  "settings": {
+    "open": true,
+    "path": "/translate",
+    "shown_path": "/settings/translate",
+    "sections": [
+      {
+        "id": "models",
+        "title": "AI 與語音",
+        "english": "Speech models AI services download delete install recognition"
+      },
+      {
+        "id": "general",
+        "title": "一般",
+        "english": "General language menu bar login"
+      },
+      {
+        "id": "shortcuts",
+        "title": "快捷鍵",
+        "english": "Shortcuts hotkeys keys fn"
+      },
+      {
+        "id": "languages",
+        "title": "語言",
+        "english": "Languages language Chinese English"
+      },
+      {
+        "id": "appearance",
+        "title": "外觀",
+        "english": "Appearance theme color palette transparency size sidebar overlay style position opacity corners recording pill"
+      },
+      {
+        "id": "audio",
+        "title": "麥克風與聲音",
+        "english": "Audio microphone input device sounds silence"
+      },
+      {
+        "id": "privacy",
+        "title": "隱私權",
+        "english": "Privacy history audio logs"
+      },
+      {
+        "id": "storage",
+        "title": "歷史與儲存",
+        "english": "Storage disk data folder reset"
+      },
+      {
+        "id": "permissions",
+        "title": "權限",
+        "english": "Permissions microphone accessibility privacy"
+      },
+      {
+        "id": "about",
+        "title": "診斷與關於",
+        "english": "Diagnostics about version bug report"
+      },
+      {
+        "id": "language-models",
+        "title": "AI 服務",
+        "english": "Language models services providers API"
+      },
+      {
+        "id": "transcribe",
+        "title": "轉錄",
+        "english": "Transcribe dictation shortcut AI polish review before inserting end word"
+      },
+      {
+        "id": "translate",
+        "title": "翻譯",
+        "english": "Translate shortcut target language review before inserting"
+      },
+      {
+        "id": "rewrite",
+        "title": "提問",
+        "english": "Ask rewrite shortcut review before inserting"
+      },
+      {
+        "id": "meetings",
+        "title": "會議",
+        "english": "Meetings speakers summary captions translation detect recording"
+      }
+    ],
+    "feature": {
+      "hints": true,
+      "feature": "translate",
+      "prefix": "tl",
+      "title": "翻譯",
+      "caption": "說話或選取文字，得到另一種語言",
+      "shortcuts": {
+        "prefix": "tl",
+        "no_tap_notice": "沒有輔助使用權限時，只能用 ⌃⌥空格 這類組合鍵。fn、單個變更鍵、連按兩下和長按都需要這個權限。",
+        "hotkeys_installed": false
+      },
+      "models": {
+        "prefix": "tl",
+        "before": [
+          {
+            "key": "tl-no-asr",
+            "text": "翻譯還聽不到你說話",
+            "note": "仍可翻譯選取的文字，要用語音，請下載語音辨識模型",
+            "warning": false,
+            "action": "models",
+            "action_label": "選擇模型…"
+          },
+          {
+            "key": "tl-no-llm",
+            "text": "翻譯需要 AI 服務",
+            "note": "連線一個，這裡和聽寫都能用",
+            "warning": true,
+            "action": "language",
+            "action_label": "設定…"
+          }
+        ],
+        "after": null,
+        "asr_label": "翻譯使用的語音辨識模型",
+        "llm_label": "翻譯用的 AI 服務",
+        "asr": {
+          "value": "自動",
+          "options": [
+            {
+              "label": "自動",
+              "value": "",
+              "custom": false
+            }
+          ],
+          "disabled": true
+        },
+        "llm": {
+          "value": "自動",
+          "options": [
+            {
+              "label": "自動",
+              "value": "",
+              "custom": false
+            }
+          ],
+          "disabled": true
+        },
+        "cleanup": {
+          "enhance": true,
+          "cleanup": true,
+          "structure": false,
+          "when": {
+            "value": "最快",
+            "options": [
+              {
+                "label": "最快",
+                "value": "ahead",
+                "custom": false,
+                "note": "停下就有結果。每次停頓都會發送全文，請求最多。"
+              },
+              {
+                "label": "均衡",
+                "value": "turns",
+                "custom": false,
+                "note": "每說完一句就傳送。請求較少，結果稍晚一點。"
+              },
+              {
+                "label": "停止後",
+                "value": "stop",
+                "custom": false,
+                "note": "停止後只發一次請求。整理效果最好，請求最少，但等得最久。"
+              }
+            ],
+            "disabled": false
+          }
+        },
+        "asr_status": {
+          "key": "tl-asr-model",
+          "text": "Qwen3-ASR 1.7B (8bit)，需下載 3.2 GB",
+          "model_id": "asr.accurate",
+          "actions": [
+            {
+              "kind": "download",
+              "model_id": "asr.accurate",
+              "label": "下載",
+              "accessibility_label": "下載 Qwen3-ASR 1.7B (8bit)"
+            }
+          ]
+        }
+      },
+      "prompt": {
+        "target": {
+          "value": "自動（現在用：英語）",
+          "options": [
+            {
+              "label": "自動（現在用：英語）",
+              "value": "",
+              "custom": false
+            },
+            {
+              "label": "英語",
+              "value": "en",
+              "custom": false
+            },
+            {
+              "label": "簡體中文",
+              "value": "zh-Hans",
+              "custom": false
+            },
+            {
+              "label": "繁體中文",
+              "value": "zh-Hant",
+              "custom": false
+            },
+            {
+              "label": "粵語",
+              "value": "yue",
+              "custom": false
+            },
+            {
+              "label": "日語",
+              "value": "ja",
+              "custom": false
+            },
+            {
+              "label": "韓語",
+              "value": "ko",
+              "custom": false
+            },
+            {
+              "label": "西班牙語",
+              "value": "es",
+              "custom": false
+            },
+            {
+              "label": "法語",
+              "value": "fr",
+              "custom": false
+            },
+            {
+              "label": "德語",
+              "value": "de",
+              "custom": false
+            },
+            {
+              "label": "意大利語",
+              "value": "it",
+              "custom": false
+            },
+            {
+              "label": "葡萄牙語",
+              "value": "pt",
+              "custom": false
+            },
+            {
+              "label": "俄語",
+              "value": "ru",
+              "custom": false
+            },
+            {
+              "label": "荷蘭語",
+              "value": "nl",
+              "custom": false
+            },
+            {
+              "label": "土耳其語",
+              "value": "tr",
+              "custom": false
+            },
+            {
+              "label": "波蘭語",
+              "value": "pl",
+              "custom": false
+            },
+            {
+              "label": "烏克蘭語",
+              "value": "uk",
+              "custom": false
+            },
+            {
+              "label": "阿拉伯語",
+              "value": "ar",
+              "custom": false
+            },
+            {
+              "label": "希伯來語",
+              "value": "he",
+              "custom": false
+            },
+            {
+              "label": "印地語",
+              "value": "hi",
+              "custom": false
+            },
+            {
+              "label": "泰語",
+              "value": "th",
+              "custom": false
+            },
+            {
+              "label": "越南語",
+              "value": "vi",
+              "custom": false
+            },
+            {
+              "label": "印度尼西亞語",
+              "value": "id",
+              "custom": false
+            },
+            {
+              "label": "馬來語",
+              "value": "ms",
+              "custom": false
+            }
+          ],
+          "disabled": false
+        },
+        "target_warning": false,
+        "languages": "中文",
+        "cleanup": true,
+        "card": {
+          "show": false,
+          "size": 0
+        }
+      },
+      "demo": {
+        "from": "示範改期了，我們下週再說",
+        "to": "The demo has moved, so let’s pick it up next week"
+      },
+      "lab_note": "把你的話或選取的文字變成另一種語言"
+    },
+    "choice": {
+      "feature": "translate",
+      "asr": {
+        "value": "自動",
+        "options": [
+          {
+            "label": "自動",
+            "value": "",
+            "custom": false
+          }
+        ],
+        "disabled": true
+      },
+      "llm": {
+        "value": "自動",
+        "options": [
+          {
+            "label": "自動",
+            "value": "",
+            "custom": false
+          }
+        ],
+        "disabled": true
+      },
+      "asr_label": "翻譯使用的語音辨識模型",
+      "llm_label": "翻譯用的 AI 服務",
+      "problems": [
+        {
+          "key": "tl-asr-model",
+          "text": "Qwen3-ASR 1.7B (8bit)，需下載 3.2 GB",
+          "model_id": "asr.accurate",
+          "actions": [
+            {
+              "kind": "download",
+              "model_id": "asr.accurate",
+              "label": "下載",
+              "accessibility_label": "下載 Qwen3-ASR 1.7B (8bit)"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

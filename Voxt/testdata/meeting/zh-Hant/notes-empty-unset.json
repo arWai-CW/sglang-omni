@@ -1,0 +1,37 @@
+{
+  "name": "notes-empty-unset",
+  "kind": "notes",
+  "notes": {
+    "read": true,
+    "loading": false,
+    "error": "",
+    "count_label": "",
+    "rows": [],
+    "edit": {
+      "id": "",
+      "draft": "",
+      "saving": false
+    },
+    "shortcut": {
+      "page_hint": "在任意應用裡說出想法，Voxt 會記到這裡",
+      "keys": "",
+      "problems": null,
+      "problem_codes": null,
+      "system_codes": null,
+      "empty_hint": "選一個鍵，開始記筆記"
+    },
+    "key_notice": {
+      "text": "「筆記」還沒有快捷鍵。選一個，就能在任意應用裡記筆記",
+      "key": {
+        "id": "note/0",
+        "label": "筆記",
+        "text": "選一個鍵"
+      }
+    },
+    "empty_key": {
+      "id": "note/0",
+      "label": "筆記",
+      "text": "選一個鍵"
+    }
+  }
+}

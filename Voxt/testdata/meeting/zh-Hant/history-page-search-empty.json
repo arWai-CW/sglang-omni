@@ -1,0 +1,27 @@
+{
+  "name": "history-page-search-empty",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "transcribe",
+    "query": "nothing like this",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [],
+    "empty": {
+      "search": true,
+      "kind": "",
+      "title": "沒有與「nothing like this」比對的紀錄",
+      "body": "",
+      "action_label": "清除搜尋"
+    }
+  }
+}

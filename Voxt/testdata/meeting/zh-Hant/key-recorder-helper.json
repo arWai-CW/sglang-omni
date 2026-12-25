@@ -1,0 +1,10 @@
+{
+  "name": "key-recorder-helper",
+  "kind": "key-recorder",
+  "key_recorder": {
+    "id": "note/0",
+    "label": "筆記",
+    "text": "請按快捷鍵…",
+    "listening": true
+  }
+}

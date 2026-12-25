@@ -1,0 +1,37 @@
+{
+  "name": "history-settings-filtered-jsonl",
+  "kind": "history-settings",
+  "history_settings": {
+    "open": true,
+    "directory": "~/Custom Recordings",
+    "missing_notice": "",
+    "can_use_default": true,
+    "usage_text": "2 段錄音，2 KB",
+    "can_delete": true,
+    "can_export": true,
+    "recording_scopes": [
+      "全部錄音",
+      "翻譯中比對「agenda」的"
+    ],
+    "recording_scope": "全部錄音",
+    "text_scopes": [
+      "全部紀錄",
+      "翻譯中比對「agenda」的"
+    ],
+    "text_scope": "全部紀錄",
+    "text_formats": [
+      "Markdown",
+      "JSONL"
+    ],
+    "text_format": "JSONL",
+    "text_busy": false,
+    "busy": false,
+    "busy_label": "",
+    "progress": 0,
+    "can_cancel": false,
+    "prune_ask": false,
+    "prune_prompt": "",
+    "prune_detail": "",
+    "delete_audio_ask": false
+  }
+}

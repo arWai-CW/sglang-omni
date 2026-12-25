@@ -131,6 +131,12 @@
           "selected": false
         },
         {
+          "language": "yue",
+          "thinking": {},
+          "label": "粤语",
+          "selected": false
+        },
+        {
           "language": "ja",
           "thinking": {},
           "label": "日语",
@@ -278,6 +284,12 @@
           "language": "zh-Hant",
           "thinking": {},
           "label": "繁体中文",
+          "selected": false
+        },
+        {
+          "language": "yue",
+          "thinking": {},
+          "label": "粤语",
           "selected": false
         },
         {

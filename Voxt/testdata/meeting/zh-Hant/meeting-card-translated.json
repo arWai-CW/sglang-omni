@@ -1,0 +1,226 @@
+{
+  "name": "meeting-card-translated",
+  "kind": "overlay",
+  "overlay": {
+    "visible": true,
+    "shape": "chat",
+    "id": "fixture-live",
+    "state": "recording",
+    "mode": "meeting",
+    "dot": "live",
+    "elapsed_text": "1:05:02",
+    "collapsed": false,
+    "starting": false,
+    "paused": false,
+    "controls": true,
+    "time_stays": false,
+    "mode_title": "會議",
+    "modes": [
+      {
+        "id": "meeting",
+        "title": "會議",
+        "hint": "Zoom、Meet 或 Teams 通話",
+        "selected": true
+      },
+      {
+        "id": "captions",
+        "title": "字幕",
+        "hint": "給演講、影片或你自己的幻燈片配字幕",
+        "selected": false
+      },
+      {
+        "id": "recording",
+        "title": "語音備忘",
+        "hint": "邊想邊說，或現場的講話",
+        "selected": false
+      }
+    ],
+    "translates": true,
+    "target_title": "簡體中文",
+    "targets": [
+      {
+        "id": "",
+        "title": "不翻譯",
+        "selected": false
+      },
+      {
+        "id": "auto",
+        "title": "自動（現在用：）",
+        "selected": false
+      },
+      {
+        "id": "en",
+        "title": "英語",
+        "selected": false
+      },
+      {
+        "id": "zh-Hans",
+        "title": "簡體中文",
+        "selected": true
+      },
+      {
+        "id": "zh-Hant",
+        "title": "繁體中文",
+        "selected": false
+      },
+      {
+        "id": "yue",
+        "title": "粵語",
+        "selected": false
+      },
+      {
+        "id": "ja",
+        "title": "日語",
+        "selected": false
+      },
+      {
+        "id": "ko",
+        "title": "韓語",
+        "selected": false
+      },
+      {
+        "id": "es",
+        "title": "西班牙語",
+        "selected": false
+      },
+      {
+        "id": "fr",
+        "title": "法語",
+        "selected": false
+      },
+      {
+        "id": "de",
+        "title": "德語",
+        "selected": false
+      },
+      {
+        "id": "it",
+        "title": "意大利語",
+        "selected": false
+      },
+      {
+        "id": "pt",
+        "title": "葡萄牙語",
+        "selected": false
+      },
+      {
+        "id": "ru",
+        "title": "俄語",
+        "selected": false
+      },
+      {
+        "id": "nl",
+        "title": "荷蘭語",
+        "selected": false
+      },
+      {
+        "id": "tr",
+        "title": "土耳其語",
+        "selected": false
+      },
+      {
+        "id": "pl",
+        "title": "波蘭語",
+        "selected": false
+      },
+      {
+        "id": "uk",
+        "title": "烏克蘭語",
+        "selected": false
+      },
+      {
+        "id": "ar",
+        "title": "阿拉伯語",
+        "selected": false
+      },
+      {
+        "id": "he",
+        "title": "希伯來語",
+        "selected": false
+      },
+      {
+        "id": "hi",
+        "title": "印地語",
+        "selected": false
+      },
+      {
+        "id": "th",
+        "title": "泰語",
+        "selected": false
+      },
+      {
+        "id": "vi",
+        "title": "越南語",
+        "selected": false
+      },
+      {
+        "id": "id",
+        "title": "印度尼西亞語",
+        "selected": false
+      },
+      {
+        "id": "ms",
+        "title": "馬來語",
+        "selected": false
+      }
+    ],
+    "more_items": [
+      {
+        "id": "fold",
+        "label": "收合為小條"
+      },
+      {
+        "id": "copy",
+        "label": "複製轉錄稿",
+        "rule": true
+      },
+      {
+        "id": "context",
+        "label": "這場會議的背景…",
+        "rule": true
+      },
+      {
+        "id": "dictionary",
+        "label": "詞典…"
+      },
+      {
+        "id": "discard",
+        "label": "丟棄會議…",
+        "danger": true,
+        "rule": true
+      }
+    ],
+    "rows": [
+      {
+        "key": "segment-system",
+        "who": "",
+        "speaker_id": "s1",
+        "text": "A complete answer.",
+        "me": false,
+        "live": false,
+        "first": true,
+        "source": "system"
+      },
+      {
+        "key": "live/mic",
+        "who": "你",
+        "speaker_id": "me",
+        "text": "still listening",
+        "me": true,
+        "live": true,
+        "first": true,
+        "source": "mic"
+      },
+      {
+        "key": "live/system",
+        "who": "",
+        "speaker_id": "",
+        "text": "system live",
+        "me": false,
+        "live": true,
+        "first": true,
+        "source": "system"
+      }
+    ]
+  }
+}

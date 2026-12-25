@@ -1,0 +1,65 @@
+{
+  "name": "sheet-hotkeys",
+  "kind": "shell-sheet",
+  "shell_ui": {
+    "sheet_open": true
+  },
+  "shell_sheet": {
+    "groups": [
+      {
+        "title": "全域",
+        "rows": [
+          {
+            "keys": "右 ⌥",
+            "title": "轉錄"
+          },
+          {
+            "keys": "右 ⌥ ⇧",
+            "title": "翻譯"
+          },
+          {
+            "keys": "⌃ 右 ⌥",
+            "title": "提問"
+          },
+          {
+            "keys": "⌃⌥V",
+            "title": "貼上最近結果"
+          }
+        ]
+      },
+      {
+        "title": "導覽",
+        "rows": [
+          {
+            "keys": "⌘K",
+            "title": "命令面板"
+          },
+          {
+            "keys": "⌘1 … ⌘6",
+            "title": "首頁、歷史、筆記、會議、詞典、Lab"
+          },
+          {
+            "keys": "⌘,",
+            "title": "設定"
+          },
+          {
+            "keys": "⌘[  ⌘]",
+            "title": "後退、前進"
+          },
+          {
+            "keys": "⇧⌘L",
+            "title": "顯示或隱藏日誌面板"
+          },
+          {
+            "keys": "?",
+            "title": "鍵盤快捷鍵"
+          },
+          {
+            "keys": "Esc",
+            "title": "關閉對話框或彈出面板"
+          }
+        ]
+      }
+    ]
+  }
+}

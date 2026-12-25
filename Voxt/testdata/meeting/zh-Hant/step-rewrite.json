@@ -1,0 +1,88 @@
+{
+  "name": "step-rewrite",
+  "kind": "onboarding",
+  "onboarding": {
+    "open": true,
+    "step": 5,
+    "step_titles": [
+      "歡迎",
+      "權限",
+      "模型",
+      "轉錄",
+      "翻譯",
+      "提問",
+      "更多"
+    ],
+    "passed": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "title": "試一試提問",
+    "subtitle": "提問按你說的寫一段內容，或者修改選取的文字。按快捷鍵（或點「開始」），說一句想寫的內容。",
+    "recording": false,
+    "try": {
+      "prefix": "ob-rw",
+      "shortcut": {
+        "present": true,
+        "feature_title": "提問",
+        "text": "⌃ 右 ⌥",
+        "how": "按一下開始，再按一下停止",
+        "accessibility_warning": false,
+        "keyboard": {
+          "visible": true,
+          "lit_keys": {
+            "control-left": true,
+            "control-right": true,
+            "option-right": true
+          },
+          "extra_key": ""
+        }
+      },
+      "conflicts": null,
+      "passed": false,
+      "sample_title": "例如說",
+      "sample_text": "給團隊寫一條短訊息，說我站會要晚到十分鐘。",
+      "sample_action": false,
+      "hint": "",
+      "card": {
+        "mine": false,
+        "state": "",
+        "session_kind": "",
+        "live": false,
+        "ended": false,
+        "recording": false,
+        "composing": false,
+        "cancelled": false,
+        "failed": false,
+        "levels": null,
+        "heard": false,
+        "elapsed_text": "",
+        "partial": "",
+        "draft": "",
+        "working_text": "",
+        "busy_text": "",
+        "failure_text": "",
+        "show_result": false,
+        "result": "",
+        "raw": "",
+        "show_raw": false,
+        "raw_title": "",
+        "timings": "",
+        "problem_code": ""
+      }
+    },
+    "footer": {
+      "mode": "try-wait",
+      "busy": false,
+      "back": true,
+      "continue_label": "繼續",
+      "continue_tooltip": "試一次並得到結果後才能繼續",
+      "continue_disabled": true
+    }
+  }
+}

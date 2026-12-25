@@ -1,0 +1,14 @@
+{
+  "name": "updates-release-error-generic",
+  "kind": "updates-release",
+  "updates_release": {
+    "available": true,
+    "done": true,
+    "newer": false,
+    "title": "無法檢查更新",
+    "subtitle": "",
+    "error_text": "Voxt 讀不到 GitHub 上的版本清單：fixture release list failed",
+    "notes": "",
+    "download": ""
+  }
+}

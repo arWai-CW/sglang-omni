@@ -1,0 +1,14 @@
+{
+  "name": "updates-release-error-timeout",
+  "kind": "updates-release",
+  "updates_release": {
+    "available": true,
+    "done": true,
+    "newer": false,
+    "title": "無法檢查更新",
+    "subtitle": "",
+    "error_text": "GitHub 沒有及時迴應。請檢查網路連線，或「設定 › 歷史與儲存」裡的代理伺服器。",
+    "notes": "",
+    "download": ""
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "name": "history-detail-no-text-retry",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "transcribe",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [
+      {
+        "id": "history-retry",
+        "title": "沒有收到內容",
+        "failed_title": true,
+        "meta": "轉錄，在 Notes，5 分鐘前 · 可以重試",
+        "selected": true,
+        "copy_text": "",
+        "raw_copy_text": "",
+        "can_reveal": true,
+        "retry": {
+          "available": true,
+          "wanted": true,
+          "active": false,
+          "label": "重試",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      }
+    ],
+    "detail": {
+      "id": "history-retry",
+      "meta": "轉錄，在 Notes，5 分鐘前",
+      "failed": "沒有收到內容",
+      "reason": "語音模型沒有聽到話。麥克風可能靜音了。",
+      "text_blocks": null,
+      "can_reveal": true,
+      "retry": {
+        "available": true,
+        "wanted": true,
+        "active": false,
+        "label": "重試",
+        "disabled": false,
+        "stage": "",
+        "stage_text": ""
+      },
+      "retry_button": "重試",
+      "kept": "錄音保留到 1月3日，期間可以重試",
+      "transcript": true,
+      "facts": [
+        {
+          "label": "時間",
+          "value": "1月2日 14:59"
+        },
+        {
+          "label": "應用程式規則",
+          "value": "Fixture rule（App）"
+        },
+        {
+          "label": "語音辨識模型",
+          "value": "Fixture speech model"
+        },
+        {
+          "label": "語言模型",
+          "value": "Fixture language model"
+        },
+        {
+          "label": "音效",
+          "value": "已濾除低頻嗡聲，音量 +1.5 dB"
+        },
+        {
+          "label": "錄音",
+          "value": "7.5 s，送去辨識 2.5 s"
+        },
+        {
+          "label": "辨識",
+          "value": "850 ms"
+        },
+        {
+          "label": "整理",
+          "value": "1.2 s"
+        },
+        {
+          "label": "總計",
+          "value": "2.4 s"
+        }
+      ]
+    }
+  }
+}

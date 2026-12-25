@@ -1,0 +1,55 @@
+{
+  "name": "remote-cards-upload",
+  "kind": "remote-cards",
+  "remote_cards": {
+    "kind": "asr",
+    "groups": [
+      {
+        "key": "remote-asr-mine",
+        "title": "已設定",
+        "cards": [
+          {
+            "kind": "asr",
+            "id": "fixture",
+            "account": "asr.fixture",
+            "name": "Fixture service",
+            "model": "fixture-model",
+            "where": "遠端",
+            "configured": true,
+            "status": "success",
+            "status_text": "就緒",
+            "key_text": "••••",
+            "key_status": "neutral",
+            "test": {
+              "state": "success",
+              "text": "0.4 秒回覆",
+              "long_text": "已連線，0.4 秒回覆",
+              "tooltip": "0.4 秒回覆",
+              "long_tooltip": "已連線，0.4 秒回覆"
+            }
+          }
+        ]
+      },
+      {
+        "key": "remote-asr-online",
+        "title": "線上服務",
+        "caption": "只有選用這個服務的功能纔會把錄音發給它",
+        "cards": [
+          {
+            "kind": "asr",
+            "id": "online-speech",
+            "account": "asr.online-speech",
+            "name": "Online speech",
+            "model": "fixture-model",
+            "where": "遠端",
+            "configured": false,
+            "status": "neutral",
+            "status_text": "未設定",
+            "key_text": "…",
+            "key_status": "neutral"
+          }
+        ]
+      }
+    ]
+  }
+}

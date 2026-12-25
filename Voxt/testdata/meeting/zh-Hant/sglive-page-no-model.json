@@ -1,0 +1,23 @@
+{
+  "name": "sglive-page-no-model",
+  "kind": "sglive-page",
+  "sglive_page": {
+    "status": "SGLive 未開啟",
+    "problem": "請在 SGLive 的設定裡選擇模型",
+    "first": {
+      "label": "SGLive 設定",
+      "action": "sglive"
+    },
+    "key": {
+      "id": "sglive/0",
+      "label": "SGLive",
+      "text": "未設定"
+    },
+    "model": "選擇模型",
+    "examples": [
+      "「開啟 Safari，查一下杭州的天氣」",
+      "「新增一條備忘錄，寫三個晚飯的主意」",
+      "「開啟下載資料夾裡最新的 PDF」"
+    ]
+  }
+}

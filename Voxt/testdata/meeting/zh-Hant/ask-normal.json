@@ -1,0 +1,25 @@
+{
+  "name": "ask-normal",
+  "kind": "meeting-ask",
+  "ask": {
+    "visible": true,
+    "title": "要錄製這場會議嗎？",
+    "detail": "Zoom正在使用你的麥克風",
+    "start": "錄製",
+    "menu_open": false,
+    "menu": [
+      {
+        "id": "auto",
+        "label": "直接錄製通話，不再詢問"
+      },
+      {
+        "id": "disable",
+        "label": "不再詢問"
+      },
+      {
+        "id": "settings",
+        "label": "會議設定…"
+      }
+    ]
+  }
+}

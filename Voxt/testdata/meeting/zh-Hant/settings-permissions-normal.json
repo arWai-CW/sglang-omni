@@ -1,0 +1,134 @@
+{
+  "name": "settings-permissions-normal",
+  "kind": "settings",
+  "settings": {
+    "open": true,
+    "path": "/permissions",
+    "shown_path": "/settings/permissions",
+    "sections": [
+      {
+        "id": "models",
+        "title": "AI 與語音",
+        "english": "Speech models AI services download delete install recognition"
+      },
+      {
+        "id": "general",
+        "title": "一般",
+        "english": "General language menu bar login"
+      },
+      {
+        "id": "shortcuts",
+        "title": "快捷鍵",
+        "english": "Shortcuts hotkeys keys fn"
+      },
+      {
+        "id": "languages",
+        "title": "語言",
+        "english": "Languages language Chinese English"
+      },
+      {
+        "id": "appearance",
+        "title": "外觀",
+        "english": "Appearance theme color palette transparency size sidebar overlay style position opacity corners recording pill"
+      },
+      {
+        "id": "audio",
+        "title": "麥克風與聲音",
+        "english": "Audio microphone input device sounds silence"
+      },
+      {
+        "id": "privacy",
+        "title": "隱私權",
+        "english": "Privacy history audio logs"
+      },
+      {
+        "id": "storage",
+        "title": "歷史與儲存",
+        "english": "Storage disk data folder reset"
+      },
+      {
+        "id": "permissions",
+        "title": "權限",
+        "english": "Permissions microphone accessibility privacy"
+      },
+      {
+        "id": "about",
+        "title": "診斷與關於",
+        "english": "Diagnostics about version bug report"
+      },
+      {
+        "id": "language-models",
+        "title": "AI 服務",
+        "english": "Language models services providers API"
+      },
+      {
+        "id": "transcribe",
+        "title": "轉錄",
+        "english": "Transcribe dictation shortcut AI polish review before inserting end word"
+      },
+      {
+        "id": "translate",
+        "title": "翻譯",
+        "english": "Translate shortcut target language review before inserting"
+      },
+      {
+        "id": "rewrite",
+        "title": "提問",
+        "english": "Ask rewrite shortcut review before inserting"
+      },
+      {
+        "id": "meetings",
+        "title": "會議",
+        "english": "Meetings speakers summary captions translation detect recording"
+      }
+    ],
+    "permissions": {
+      "ask_required": false,
+      "microphone": {
+        "permission_id": "microphone",
+        "settings_url": "x-apple.systempreferences:com.apple.preference.security?Privacy_Microphone",
+        "status": "已允許",
+        "allowed": true,
+        "known": true,
+        "ask": false,
+        "open": false
+      },
+      "accessibility": {
+        "permission_id": "accessibility",
+        "settings_url": "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility",
+        "status": "已允許",
+        "allowed": true,
+        "known": true,
+        "ask": false,
+        "open": false
+      },
+      "system_audio": {
+        "permission_id": "systemAudio",
+        "settings_url": "x-apple.systempreferences:com.apple.preference.security?Privacy_AudioCapture",
+        "status": "還沒請求",
+        "allowed": false,
+        "known": true,
+        "ask": true,
+        "open": false
+      },
+      "speech_recognition": {
+        "permission_id": "speechRecognition",
+        "settings_url": "x-apple.systempreferences:com.apple.preference.security?Privacy_SpeechRecognition",
+        "status": "未允許",
+        "allowed": false,
+        "known": true,
+        "ask": false,
+        "open": true
+      },
+      "screen_recording": {
+        "permission_id": "screenRecording",
+        "settings_url": "x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture",
+        "status": "未允許",
+        "allowed": false,
+        "known": true,
+        "ask": true,
+        "open": false
+      }
+    }
+  }
+}

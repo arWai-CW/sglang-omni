@@ -1,0 +1,57 @@
+{
+  "name": "remote-cards-error",
+  "kind": "remote-cards",
+  "remote_cards": {
+    "kind": "asr",
+    "groups": [
+      {
+        "key": "remote-asr-mine",
+        "title": "已設定",
+        "cards": [
+          {
+            "kind": "asr",
+            "id": "fixture",
+            "account": "asr.fixture",
+            "name": "Fixture service",
+            "model": "fixture-model",
+            "where": "遠端",
+            "realtime": true,
+            "configured": true,
+            "status": "danger",
+            "status_text": "測試失敗",
+            "key_text": "••••",
+            "key_status": "neutral",
+            "test": {
+              "state": "failure",
+              "code": "network",
+              "text": "失敗",
+              "long_text": "語音辨識模型已停止或沒有回應。請稍後再試。",
+              "tooltip": "語音辨識模型已停止或沒有回應。請稍後再試。\n\nredacted fixture detail",
+              "long_tooltip": "語音辨識模型已停止或沒有回應。請稍後再試。\n\nredacted fixture detail"
+            }
+          }
+        ]
+      },
+      {
+        "key": "remote-asr-online",
+        "title": "線上服務",
+        "caption": "只有選用這個服務的功能纔會把錄音發給它",
+        "cards": [
+          {
+            "kind": "asr",
+            "id": "online-speech",
+            "account": "asr.online-speech",
+            "name": "Online speech",
+            "model": "fixture-model",
+            "where": "遠端",
+            "configured": false,
+            "status": "neutral",
+            "status_text": "未設定",
+            "key_text": "…",
+            "key_status": "neutral"
+          }
+        ]
+      }
+    ]
+  }
+}

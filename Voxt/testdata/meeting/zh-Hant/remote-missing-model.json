@@ -1,0 +1,71 @@
+{
+  "name": "remote-missing-model",
+  "kind": "remote",
+  "remote": {
+    "cards": {
+      "kind": "llm",
+      "groups": [
+        {
+          "key": "remote-mine",
+          "title": "已設定",
+          "cards": [
+            {
+              "kind": "llm",
+              "id": "fixture",
+              "account": "llm.fixture",
+              "name": "Fixture service",
+              "model": "fixture-model",
+              "used": "用於改寫",
+              "where": "遠端",
+              "configured": true,
+              "missing": "model",
+              "status": "warning",
+              "status_text": "沒有模型",
+              "key_text": "沒有模型",
+              "key_status": "warning"
+            }
+          ]
+        },
+        {
+          "key": "remote-here",
+          "title": "本機",
+          "caption": "免費，文字不離開這台 Mac",
+          "cards": [
+            {
+              "kind": "llm",
+              "id": "local-fixture",
+              "account": "llm.local-fixture",
+              "name": "Local fixture",
+              "model": "fixture-model",
+              "where": "",
+              "configured": false,
+              "status": "neutral",
+              "status_text": "未設定",
+              "key_text": "…",
+              "key_status": "neutral"
+            }
+          ]
+        },
+        {
+          "key": "remote-online",
+          "title": "線上服務",
+          "cards": [
+            {
+              "kind": "llm",
+              "id": "online-fixture",
+              "account": "llm.online-fixture",
+              "name": "Online fixture",
+              "model": "fixture-model",
+              "where": "",
+              "configured": false,
+              "status": "neutral",
+              "status_text": "未設定",
+              "key_text": "…",
+              "key_status": "neutral"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

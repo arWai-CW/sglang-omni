@@ -1,0 +1,27 @@
+{
+  "name": "history-page-error-initial",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "fixture read failed",
+    "kind": "transcribe",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [],
+    "empty": {
+      "search": false,
+      "kind": "transcribe",
+      "title": "還沒有轉錄紀錄",
+      "body": "每次的結果都會顯示在這裡",
+      "action_label": "設定轉錄"
+    }
+  }
+}

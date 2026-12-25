@@ -1,0 +1,268 @@
+{
+  "name": "card-redone-long",
+  "kind": "session-overlay",
+  "session": {
+    "revision": 3,
+    "session_id": "t2",
+    "state": "done",
+    "mode": "answer",
+    "pill": {
+      "kind": "",
+      "title": "",
+      "working_label": "",
+      "elapsed_text": "",
+      "levels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "heard": false,
+      "starting": false,
+      "waiting": "",
+      "can_think": false
+    },
+    "card": {
+      "id": "t2",
+      "kind": "translate",
+      "title": "翻譯",
+      "target_name": "Arc",
+      "language": "ja",
+      "language_label": "日語",
+      "thinking": {},
+      "follow_tooltip": "就此提問 R",
+      "copy_tooltip": "複製 C",
+      "main_key": "↵",
+      "close_key": "Esc",
+      "size_step": 0,
+      "long": true,
+      "levels": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "blocks": [
+        {
+          "key": "answer",
+          "kind": "body",
+          "turn": 0,
+          "text": "goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。goroutine 是由 Go 运行时管理的轻量级线程，启动成本很低，一个程序里同时运行成千上万个也很常见。",
+          "selectable": true
+        }
+      ],
+      "live": [
+        {
+          "key": "",
+          "kind": "",
+          "turn": 0,
+          "text": "",
+          "selectable": false
+        },
+        {
+          "key": "",
+          "kind": "",
+          "turn": 0,
+          "text": "",
+          "selectable": false
+        }
+      ],
+      "live_count": 0,
+      "busy": false,
+      "recording": false,
+      "writing": false,
+      "conversation": false,
+      "failed": false,
+      "copied": false,
+      "heard": false,
+      "can_insert": true,
+      "can_copy": true,
+      "can_follow_up": true,
+      "can_stop": false,
+      "can_stop_answer": false,
+      "can_retry": false,
+      "can_language": true,
+      "show_thinking": false,
+      "can_think": false
+    }
+  },
+  "session_ui": {
+    "overlay": {
+      "position": "top",
+      "opacity": 0.8,
+      "radius": 16,
+      "margin": 152,
+      "show_time": false,
+      "live_lines": false
+    },
+    "language_menu": {
+      "kind": "language",
+      "label": "翻譯成",
+      "options": [
+        {
+          "language": "en",
+          "thinking": {},
+          "label": "英語",
+          "selected": false
+        },
+        {
+          "language": "zh-Hans",
+          "thinking": {},
+          "label": "簡體中文",
+          "selected": false
+        },
+        {
+          "language": "zh-Hant",
+          "thinking": {},
+          "label": "繁體中文",
+          "selected": false
+        },
+        {
+          "language": "yue",
+          "thinking": {},
+          "label": "粵語",
+          "selected": false
+        },
+        {
+          "language": "ja",
+          "thinking": {},
+          "label": "日語",
+          "selected": true
+        },
+        {
+          "language": "ko",
+          "thinking": {},
+          "label": "韓語",
+          "selected": false
+        },
+        {
+          "language": "es",
+          "thinking": {},
+          "label": "西班牙語",
+          "selected": false
+        },
+        {
+          "language": "fr",
+          "thinking": {},
+          "label": "法語",
+          "selected": false
+        },
+        {
+          "language": "de",
+          "thinking": {},
+          "label": "德語",
+          "selected": false
+        },
+        {
+          "language": "it",
+          "thinking": {},
+          "label": "意大利語",
+          "selected": false
+        },
+        {
+          "language": "pt",
+          "thinking": {},
+          "label": "葡萄牙語",
+          "selected": false
+        },
+        {
+          "language": "ru",
+          "thinking": {},
+          "label": "俄語",
+          "selected": false
+        },
+        {
+          "language": "nl",
+          "thinking": {},
+          "label": "荷蘭語",
+          "selected": false
+        },
+        {
+          "language": "tr",
+          "thinking": {},
+          "label": "土耳其語",
+          "selected": false
+        },
+        {
+          "language": "pl",
+          "thinking": {},
+          "label": "波蘭語",
+          "selected": false
+        },
+        {
+          "language": "uk",
+          "thinking": {},
+          "label": "烏克蘭語",
+          "selected": false
+        },
+        {
+          "language": "ar",
+          "thinking": {},
+          "label": "阿拉伯語",
+          "selected": false
+        },
+        {
+          "language": "he",
+          "thinking": {},
+          "label": "希伯來語",
+          "selected": false
+        },
+        {
+          "language": "hi",
+          "thinking": {},
+          "label": "印地語",
+          "selected": false
+        },
+        {
+          "language": "th",
+          "thinking": {},
+          "label": "泰語",
+          "selected": false
+        },
+        {
+          "language": "vi",
+          "thinking": {},
+          "label": "越南語",
+          "selected": false
+        },
+        {
+          "language": "id",
+          "thinking": {},
+          "label": "印度尼西亞語",
+          "selected": false
+        },
+        {
+          "language": "ms",
+          "thinking": {},
+          "label": "馬來語",
+          "selected": false
+        }
+      ],
+      "selected_index": 4
+    }
+  }
+}

@@ -131,6 +131,12 @@
           "selected": false
         },
         {
+          "language": "yue",
+          "thinking": {},
+          "label": "Cantonese",
+          "selected": false
+        },
+        {
           "language": "ja",
           "thinking": {},
           "label": "Japanese",
@@ -278,6 +284,12 @@
           "language": "zh-Hant",
           "thinking": {},
           "label": "Traditional Chinese",
+          "selected": false
+        },
+        {
+          "language": "yue",
+          "thinking": {},
+          "label": "Cantonese",
           "selected": false
         },
         {

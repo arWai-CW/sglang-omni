@@ -1,0 +1,250 @@
+{
+  "name": "settings-languages-normal",
+  "kind": "settings",
+  "settings": {
+    "open": true,
+    "path": "/languages",
+    "shown_path": "/settings/languages",
+    "sections": [
+      {
+        "id": "models",
+        "title": "AI 與語音",
+        "english": "Speech models AI services download delete install recognition"
+      },
+      {
+        "id": "general",
+        "title": "一般",
+        "english": "General language menu bar login"
+      },
+      {
+        "id": "shortcuts",
+        "title": "快捷鍵",
+        "english": "Shortcuts hotkeys keys fn"
+      },
+      {
+        "id": "languages",
+        "title": "語言",
+        "english": "Languages language Chinese English"
+      },
+      {
+        "id": "appearance",
+        "title": "外觀",
+        "english": "Appearance theme color palette transparency size sidebar overlay style position opacity corners recording pill"
+      },
+      {
+        "id": "audio",
+        "title": "麥克風與聲音",
+        "english": "Audio microphone input device sounds silence"
+      },
+      {
+        "id": "privacy",
+        "title": "隱私權",
+        "english": "Privacy history audio logs"
+      },
+      {
+        "id": "storage",
+        "title": "歷史與儲存",
+        "english": "Storage disk data folder reset"
+      },
+      {
+        "id": "permissions",
+        "title": "權限",
+        "english": "Permissions microphone accessibility privacy"
+      },
+      {
+        "id": "about",
+        "title": "診斷與關於",
+        "english": "Diagnostics about version bug report"
+      },
+      {
+        "id": "language-models",
+        "title": "AI 服務",
+        "english": "Language models services providers API"
+      },
+      {
+        "id": "transcribe",
+        "title": "轉錄",
+        "english": "Transcribe dictation shortcut AI polish review before inserting end word"
+      },
+      {
+        "id": "translate",
+        "title": "翻譯",
+        "english": "Translate shortcut target language review before inserting"
+      },
+      {
+        "id": "rewrite",
+        "title": "提問",
+        "english": "Ask rewrite shortcut review before inserting"
+      },
+      {
+        "id": "meetings",
+        "title": "會議",
+        "english": "Meetings speakers summary captions translation detect recording"
+      }
+    ],
+    "general": {
+      "language": "跟隨系統",
+      "language_options": [
+        {
+          "code": "",
+          "label": "跟隨系統"
+        },
+        {
+          "code": "en",
+          "label": "English"
+        },
+        {
+          "code": "zh-Hans",
+          "label": "简体中文"
+        },
+        {
+          "code": "zh-Hant",
+          "label": "繁體中文"
+        }
+      ],
+      "main_language": "英語（English）",
+      "main_language_options": [
+        {
+          "code": "",
+          "label": "與介面語言相同"
+        },
+        {
+          "code": "zh",
+          "label": "中文"
+        },
+        {
+          "code": "en",
+          "label": "英語（English）"
+        },
+        {
+          "code": "ja",
+          "label": "日語（日本語）"
+        },
+        {
+          "code": "ko",
+          "label": "韓語（한국어）"
+        },
+        {
+          "code": "yue",
+          "label": "粵語"
+        },
+        {
+          "code": "fr",
+          "label": "法語（Français）"
+        },
+        {
+          "code": "de",
+          "label": "德語（Deutsch）"
+        },
+        {
+          "code": "es",
+          "label": "西班牙語（Español）"
+        },
+        {
+          "code": "pt",
+          "label": "葡萄牙語（Português）"
+        },
+        {
+          "code": "ru",
+          "label": "俄語（Русский）"
+        },
+        {
+          "code": "it",
+          "label": "意大利語（Italiano）"
+        },
+        {
+          "code": "vi",
+          "label": "越南語（Tiếng Việt）"
+        },
+        {
+          "code": "th",
+          "label": "泰語（ไทย）"
+        },
+        {
+          "code": "id",
+          "label": "印度尼西亞語（Indonesia）"
+        },
+        {
+          "code": "ar",
+          "label": "阿拉伯語（العربية）"
+        }
+      ],
+      "other_languages": [
+        {
+          "code": "ja",
+          "label": "日語（日本語）"
+        },
+        {
+          "code": "fr",
+          "label": "法語（Français）"
+        }
+      ],
+      "available_languages": [
+        {
+          "code": "zh",
+          "label": "中文"
+        },
+        {
+          "code": "ko",
+          "label": "韓語（한국어）"
+        },
+        {
+          "code": "yue",
+          "label": "粵語"
+        },
+        {
+          "code": "de",
+          "label": "德語（Deutsch）"
+        },
+        {
+          "code": "es",
+          "label": "西班牙語（Español）"
+        },
+        {
+          "code": "pt",
+          "label": "葡萄牙語（Português）"
+        },
+        {
+          "code": "ru",
+          "label": "俄語（Русский）"
+        },
+        {
+          "code": "it",
+          "label": "意大利語（Italiano）"
+        },
+        {
+          "code": "vi",
+          "label": "越南語（Tiếng Việt）"
+        },
+        {
+          "code": "th",
+          "label": "泰語（ไทย）"
+        },
+        {
+          "code": "id",
+          "label": "印度尼西亞語（Indonesia）"
+        },
+        {
+          "code": "ar",
+          "label": "阿拉伯語（العربية）"
+        }
+      ],
+      "copy_result": false,
+      "menu_bar": true,
+      "dock": true,
+      "close_to_tray": true,
+      "open_at_login": false,
+      "tasks": {
+        "model": "DeepSeek",
+        "models": [
+          {
+            "code": "",
+            "label": "DeepSeek"
+          }
+        ],
+        "folder": "~/Voxt Tasks",
+        "ask": true
+      }
+    }
+  }
+}

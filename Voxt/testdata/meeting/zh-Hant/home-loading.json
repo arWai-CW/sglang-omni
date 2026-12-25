@@ -1,0 +1,95 @@
+{
+  "name": "home-loading",
+  "kind": "home",
+  "home": {
+    "keep_history": true,
+    "slogan": {
+      "before": "按 ",
+      "keys": "右 ⌥",
+      "after": " 開始"
+    },
+    "missing": null,
+    "ready": [
+      {
+        "key": "home-mic",
+        "title": "麥克風",
+        "ok": true,
+        "warn": false,
+        "text": "已允許",
+        "kind": "",
+        "action": "",
+        "fix": ""
+      },
+      {
+        "key": "home-access",
+        "title": "輔助使用",
+        "ok": true,
+        "warn": false,
+        "text": "已允許",
+        "kind": "",
+        "action": "",
+        "fix": ""
+      },
+      {
+        "key": "home-keys",
+        "title": "快捷鍵",
+        "ok": true,
+        "warn": false,
+        "text": "右 ⌥",
+        "kind": "",
+        "action": "",
+        "fix": ""
+      }
+    ],
+    "models": [
+      {
+        "id": "home-asr",
+        "role": "聽懂你說的話",
+        "name": "Fixture speech model",
+        "state": "就緒",
+        "status": "success"
+      },
+      {
+        "id": "home-llm",
+        "role": "整理、翻譯和寫作",
+        "name": "Fixture language model",
+        "state": "就緒",
+        "status": "success"
+      }
+    ],
+    "steps": [
+      {
+        "id": "ai",
+        "title": "設定 AI 整理",
+        "text": "去掉語氣詞和重複，翻譯和提問也需要它",
+        "action": "設定…",
+        "done": true
+      },
+      {
+        "id": "translate",
+        "title": "試一試翻譯",
+        "text": "說話或選取文字，得到另一種語言",
+        "action": "試試"
+      },
+      {
+        "id": "dictionary",
+        "title": "新增你常用的名字",
+        "text": "人名、產品名和術語就能寫對",
+        "action": "開啟詞典頁"
+      },
+      {
+        "id": "meetings",
+        "title": "錄下你的下一次通話",
+        "text": "雙方說的話即時轉成文字，結束後寫總結",
+        "action": "開啟會議"
+      },
+      {
+        "id": "login",
+        "title": "登入時開啟 Voxt",
+        "text": "這樣快捷鍵始終可用",
+        "action": "開啟"
+      }
+    ],
+    "steps_done": "已完成 1/5"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "palette-filter",
+  "kind": "shell-palette",
+  "shell_ui": {
+    "palette_open": true,
+    "palette_query": "mod"
+  },
+  "shell_palette": {
+    "items": [
+      {
+        "id": "go/models",
+        "group": "設定",
+        "title": "AI 與語音"
+      },
+      {
+        "id": "go/language-models",
+        "group": "設定",
+        "title": "AI 服務"
+      }
+    ]
+  }
+}

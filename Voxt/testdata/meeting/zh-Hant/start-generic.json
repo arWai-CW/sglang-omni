@@ -1,0 +1,8 @@
+{
+  "name": "start-generic",
+  "kind": "start",
+  "start": {
+    "code": "meeting.start.failed",
+    "text": "無法開始會議：disk full"
+  }
+}

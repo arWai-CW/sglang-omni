@@ -1,0 +1,77 @@
+{
+  "name": "models-page-loading",
+  "kind": "models",
+  "models": {
+    "asr": [
+      {
+        "key": "model-asr.fast",
+        "rows": [
+          {
+            "id": "asr.fast",
+            "kind": "asr",
+            "name": "Qwen3-ASR 0.6B (4bit)",
+            "default": false,
+            "installed": false,
+            "size_text": "正在下載：178.2 MB / 712.8 MB（25%）",
+            "status_text": "正在下載…",
+            "languages": "30 種語言和 22 種中文方言，包括中文、英語、粵語、日語和韓語",
+            "actions": [
+              {
+                "kind": "cancel",
+                "model_id": "asr.fast",
+                "label": "取消",
+                "accessibility_label": "取消下載 Qwen3-ASR 0.6B (4bit)"
+              }
+            ],
+            "progress": {
+              "fraction": 0.25,
+              "label": "正在下載 Qwen3-ASR 0.6B (4bit)"
+            }
+          }
+        ]
+      }
+    ],
+    "llm": null,
+    "show_llm": false,
+    "hidden": null,
+    "hidden_open": false,
+    "advanced": {
+      "open": false,
+      "locale": "zh-Hant",
+      "value": "",
+      "selection": "自動",
+      "options": [
+        {
+          "label": "自動",
+          "value": ""
+        },
+        {
+          "label": "5 分鐘",
+          "value": "5m"
+        },
+        {
+          "label": "15 分鐘",
+          "value": "15m"
+        },
+        {
+          "label": "30 分鐘",
+          "value": "30m"
+        },
+        {
+          "label": "1 小時",
+          "value": "1h"
+        },
+        {
+          "label": "直到結束 Voxt",
+          "value": "quit"
+        }
+      ]
+    },
+    "delete": {},
+    "network": {
+      "open": false
+    },
+    "speech_context": "",
+    "speech_context_unused": false
+  }
+}

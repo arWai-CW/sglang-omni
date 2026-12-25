@@ -1,0 +1,37 @@
+{
+  "name": "history-settings-error",
+  "kind": "history-settings",
+  "history_settings": {
+    "open": true,
+    "directory": "~/Custom Recordings",
+    "missing_notice": "",
+    "can_use_default": true,
+    "usage_text": "無法統計",
+    "can_delete": false,
+    "can_export": true,
+    "recording_scopes": [
+      "全部錄音",
+      "僅轉錄"
+    ],
+    "recording_scope": "全部錄音",
+    "text_scopes": [
+      "全部紀錄",
+      "僅轉錄"
+    ],
+    "text_scope": "全部紀錄",
+    "text_formats": [
+      "Markdown",
+      "JSONL"
+    ],
+    "text_format": "Markdown",
+    "text_busy": false,
+    "busy": false,
+    "busy_label": "",
+    "progress": 0,
+    "can_cancel": false,
+    "prune_ask": false,
+    "prune_prompt": "",
+    "prune_detail": "",
+    "delete_audio_ask": false
+  }
+}

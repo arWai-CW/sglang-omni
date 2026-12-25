@@ -104,6 +104,11 @@
             "custom": false
           },
           {
+            "label": "粤语",
+            "value": "yue",
+            "custom": false
+          },
+          {
             "label": "日语",
             "value": "ja",
             "custom": false

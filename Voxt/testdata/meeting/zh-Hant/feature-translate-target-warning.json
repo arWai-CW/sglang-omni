@@ -1,0 +1,219 @@
+{
+  "name": "feature-translate-target-warning",
+  "kind": "feature",
+  "feature": {
+    "feature": "translate",
+    "prefix": "tl",
+    "title": "翻譯",
+    "caption": "說話或選取文字，得到另一種語言",
+    "shortcuts": {
+      "prefix": "tl",
+      "no_tap_notice": "沒有輔助使用權限時，只能用 ⌃⌥空格 這類組合鍵。fn、單個變更鍵、連按兩下和長按都需要這個權限。",
+      "hotkeys_installed": true
+    },
+    "models": {
+      "prefix": "tl",
+      "before": null,
+      "after": null,
+      "asr_label": "翻譯使用的語音辨識模型",
+      "llm_label": "翻譯用的 AI 服務",
+      "asr": {
+        "value": "自動（現在用：Fixture speech model）",
+        "options": [
+          {
+            "label": "自動（現在用：Fixture speech model）",
+            "value": "",
+            "custom": false
+          },
+          {
+            "label": "Fixture speech model",
+            "value": "fixture-speech",
+            "custom": false
+          }
+        ],
+        "disabled": false
+      },
+      "llm": {
+        "value": "自動（現在用：Fixture language model）",
+        "options": [
+          {
+            "label": "自動（現在用：Fixture language model）",
+            "value": "",
+            "custom": false
+          },
+          {
+            "label": "Fixture language model",
+            "value": "fixture-language",
+            "custom": false
+          }
+        ],
+        "disabled": false
+      },
+      "cleanup": {
+        "enhance": true,
+        "cleanup": true,
+        "structure": false,
+        "when": {
+          "value": "最快",
+          "options": [
+            {
+              "label": "最快",
+              "value": "ahead",
+              "custom": false,
+              "note": "停下就有結果。每次停頓都會發送全文，請求最多。"
+            },
+            {
+              "label": "均衡",
+              "value": "turns",
+              "custom": false,
+              "note": "每說完一句就傳送。請求較少，結果稍晚一點。"
+            },
+            {
+              "label": "停止後",
+              "value": "stop",
+              "custom": false,
+              "note": "停止後只發一次請求。整理效果最好，請求最少，但等得最久。"
+            }
+          ],
+          "disabled": false
+        }
+      }
+    },
+    "prompt": {
+      "target": {
+        "value": "自動（現在用：英語）",
+        "options": [
+          {
+            "label": "自動（現在用：英語）",
+            "value": "",
+            "custom": false
+          },
+          {
+            "label": "英語",
+            "value": "en",
+            "custom": false
+          },
+          {
+            "label": "簡體中文",
+            "value": "zh-Hans",
+            "custom": false
+          },
+          {
+            "label": "繁體中文",
+            "value": "zh-Hant",
+            "custom": false
+          },
+          {
+            "label": "粵語",
+            "value": "yue",
+            "custom": false
+          },
+          {
+            "label": "日語",
+            "value": "ja",
+            "custom": false
+          },
+          {
+            "label": "韓語",
+            "value": "ko",
+            "custom": false
+          },
+          {
+            "label": "西班牙語",
+            "value": "es",
+            "custom": false
+          },
+          {
+            "label": "法語",
+            "value": "fr",
+            "custom": false
+          },
+          {
+            "label": "德語",
+            "value": "de",
+            "custom": false
+          },
+          {
+            "label": "意大利語",
+            "value": "it",
+            "custom": false
+          },
+          {
+            "label": "葡萄牙語",
+            "value": "pt",
+            "custom": false
+          },
+          {
+            "label": "俄語",
+            "value": "ru",
+            "custom": false
+          },
+          {
+            "label": "荷蘭語",
+            "value": "nl",
+            "custom": false
+          },
+          {
+            "label": "土耳其語",
+            "value": "tr",
+            "custom": false
+          },
+          {
+            "label": "波蘭語",
+            "value": "pl",
+            "custom": false
+          },
+          {
+            "label": "烏克蘭語",
+            "value": "uk",
+            "custom": false
+          },
+          {
+            "label": "阿拉伯語",
+            "value": "ar",
+            "custom": false
+          },
+          {
+            "label": "希伯來語",
+            "value": "he",
+            "custom": false
+          },
+          {
+            "label": "印地語",
+            "value": "hi",
+            "custom": false
+          },
+          {
+            "label": "泰語",
+            "value": "th",
+            "custom": false
+          },
+          {
+            "label": "越南語",
+            "value": "vi",
+            "custom": false
+          },
+          {
+            "label": "印度尼西亞語",
+            "value": "id",
+            "custom": false
+          },
+          {
+            "label": "馬來語",
+            "value": "ms",
+            "custom": false
+          }
+        ],
+        "disabled": false
+      },
+      "target_warning": true,
+      "languages": "中文",
+      "cleanup": true,
+      "card": {
+        "show": false,
+        "size": 0
+      }
+    },
+    "lab_note": "把你的話或選取的文字變成另一種語言"
+  }
+}

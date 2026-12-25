@@ -1,0 +1,13 @@
+{
+  "name": "notices-models-asr",
+  "kind": "shell-notices",
+  "shell_notices": [
+    {
+      "id": "problem/models",
+      "severity": "warning",
+      "title": "沒有語音辨識模型",
+      "body": "轉錄、翻譯和提問都需要它",
+      "action_label": "開啟 AI 與語音"
+    }
+  ]
+}

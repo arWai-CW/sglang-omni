@@ -1,0 +1,88 @@
+{
+  "name": "history-detail-failed",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "transcribe",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [
+      {
+        "id": "history-failed",
+        "title": "沒有收到內容",
+        "failed_title": true,
+        "meta": "轉錄，在 Notes，5 分鐘前",
+        "selected": true,
+        "copy_text": "",
+        "raw_copy_text": "",
+        "can_reveal": false,
+        "retry": {
+          "available": false,
+          "wanted": true,
+          "active": false,
+          "label": "重試",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      }
+    ],
+    "detail": {
+      "id": "history-failed",
+      "meta": "轉錄，在 Notes，5 分鐘前",
+      "failed": "沒有收到內容",
+      "reason": "speech service failed",
+      "text_blocks": null,
+      "can_reveal": false,
+      "retry": {
+        "available": false,
+        "wanted": true,
+        "active": false,
+        "label": "重試",
+        "disabled": false,
+        "stage": "",
+        "stage_text": ""
+      },
+      "transcript": true,
+      "facts": [
+        {
+          "label": "時間",
+          "value": "1月2日 14:59"
+        },
+        {
+          "label": "語音辨識模型",
+          "value": "Fixture speech model"
+        },
+        {
+          "label": "語言模型",
+          "value": "Fixture language model"
+        },
+        {
+          "label": "錄音",
+          "value": "7.5 s，送去辨識 2.5 s"
+        },
+        {
+          "label": "辨識",
+          "value": "850 ms"
+        },
+        {
+          "label": "整理",
+          "value": "1.2 s"
+        },
+        {
+          "label": "總計",
+          "value": "2.4 s"
+        }
+      ]
+    }
+  }
+}

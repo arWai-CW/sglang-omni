@@ -1,0 +1,17 @@
+{
+  "name": "updates-about-beta",
+  "kind": "updates-settings",
+  "updates_settings": {
+    "available": true,
+    "known": true,
+    "enabled": true,
+    "check_only": false,
+    "bundle_updated": false,
+    "auto_check": true,
+    "auto_install": false,
+    "beta": true,
+    "check_description": "上次檢查：2 小時前",
+    "automatic_description": "每天檢查一次，安裝前會先詢問",
+    "beta_note": "接收 beta 版和正式版，哪個新用哪個"
+  }
+}

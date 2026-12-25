@@ -1,0 +1,767 @@
+{
+  "name": "settings-models-normal",
+  "kind": "settings",
+  "settings": {
+    "open": true,
+    "path": "/models",
+    "shown_path": "/settings/models",
+    "sections": [
+      {
+        "id": "models",
+        "title": "AI 與語音",
+        "english": "Speech models AI services download delete install recognition"
+      },
+      {
+        "id": "general",
+        "title": "一般",
+        "english": "General language menu bar login"
+      },
+      {
+        "id": "shortcuts",
+        "title": "快捷鍵",
+        "english": "Shortcuts hotkeys keys fn"
+      },
+      {
+        "id": "languages",
+        "title": "語言",
+        "english": "Languages language Chinese English"
+      },
+      {
+        "id": "appearance",
+        "title": "外觀",
+        "english": "Appearance theme color palette transparency size sidebar overlay style position opacity corners recording pill"
+      },
+      {
+        "id": "audio",
+        "title": "麥克風與聲音",
+        "english": "Audio microphone input device sounds silence"
+      },
+      {
+        "id": "privacy",
+        "title": "隱私權",
+        "english": "Privacy history audio logs"
+      },
+      {
+        "id": "storage",
+        "title": "歷史與儲存",
+        "english": "Storage disk data folder reset"
+      },
+      {
+        "id": "permissions",
+        "title": "權限",
+        "english": "Permissions microphone accessibility privacy"
+      },
+      {
+        "id": "about",
+        "title": "診斷與關於",
+        "english": "Diagnostics about version bug report"
+      },
+      {
+        "id": "language-models",
+        "title": "AI 服務",
+        "english": "Language models services providers API"
+      },
+      {
+        "id": "transcribe",
+        "title": "轉錄",
+        "english": "Transcribe dictation shortcut AI polish review before inserting end word"
+      },
+      {
+        "id": "translate",
+        "title": "翻譯",
+        "english": "Translate shortcut target language review before inserting"
+      },
+      {
+        "id": "rewrite",
+        "title": "提問",
+        "english": "Ask rewrite shortcut review before inserting"
+      },
+      {
+        "id": "meetings",
+        "title": "會議",
+        "english": "Meetings speakers summary captions translation detect recording"
+      }
+    ],
+    "models": {
+      "models": {
+        "asr": [
+          {
+            "key": "family-qwen3-asr",
+            "family_name": "Qwen3-ASR",
+            "languages": "30 種語言和 22 種中文方言，包括中文、英語、粵語、日語和韓語",
+            "rows": [
+              {
+                "id": "asr.accurate",
+                "kind": "asr",
+                "name": "Qwen3-ASR 1.7B (8bit)",
+                "default": true,
+                "installed": false,
+                "size_text": "需下載 2.5 GB",
+                "status_text": "未下載",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.accurate",
+                    "label": "下載",
+                    "accessibility_label": "下載 Qwen3-ASR 1.7B (8bit)"
+                  }
+                ]
+              },
+              {
+                "id": "asr.fast",
+                "kind": "asr",
+                "name": "Qwen3-ASR 0.6B (4bit)",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 712.8 MB",
+                "status_text": "未下載",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.fast",
+                    "label": "下載",
+                    "accessibility_label": "下載 Qwen3-ASR 0.6B (4bit)"
+                  }
+                ]
+              },
+              {
+                "id": "asr.qwen3-6bit",
+                "kind": "asr",
+                "name": "Qwen3-ASR 1.7B (6bit)",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 2.0 GB",
+                "status_text": "未下載",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.qwen3-6bit",
+                    "label": "下載",
+                    "accessibility_label": "下載 Qwen3-ASR 1.7B (6bit)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "model-asr.moss",
+            "rows": [
+              {
+                "id": "asr.moss",
+                "kind": "asr",
+                "name": "MOSS-Transcribe-Diarize",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 1.8 GB",
+                "status_text": "未下載",
+                "languages": "中文和英語",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.moss",
+                    "label": "下載",
+                    "accessibility_label": "下載 MOSS-Transcribe-Diarize"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "family-whisper",
+            "family_name": "Whisper",
+            "languages": "約 100 種語言，包括中文、英語、粵語、日語和韓語",
+            "rows": [
+              {
+                "id": "asr.whisper-turbo",
+                "kind": "asr",
+                "name": "Whisper Large v3 Turbo",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 1.6 GB",
+                "status_text": "未下載",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.whisper-turbo",
+                    "label": "下載",
+                    "accessibility_label": "下載 Whisper Large v3 Turbo"
+                  }
+                ]
+              },
+              {
+                "id": "asr.whisper-large",
+                "kind": "asr",
+                "name": "Whisper Large v3",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 3.1 GB",
+                "status_text": "未下載",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.whisper-large",
+                    "label": "下載",
+                    "accessibility_label": "下載 Whisper Large v3"
+                  }
+                ]
+              },
+              {
+                "id": "asr.whisper-small",
+                "kind": "asr",
+                "name": "Whisper Small",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 481.3 MB",
+                "status_text": "未下載",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.whisper-small",
+                    "label": "下載",
+                    "accessibility_label": "下載 Whisper Small"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "model-asr.parakeet",
+            "rows": [
+              {
+                "id": "asr.parakeet",
+                "kind": "asr",
+                "name": "Parakeet TDT 0.6B v3",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 2.5 GB",
+                "status_text": "未下載",
+                "languages": "25 種歐洲語言，包括英語、德語、法語、西班牙語和俄語",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.parakeet",
+                    "label": "下載",
+                    "accessibility_label": "下載 Parakeet TDT 0.6B v3"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "model-asr.sensevoice",
+            "rows": [
+              {
+                "id": "asr.sensevoice",
+                "kind": "asr",
+                "name": "SenseVoice Small",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 936.5 MB",
+                "status_text": "未下載",
+                "languages": "中文、粵語、英語、日語和韓語",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.sensevoice",
+                    "label": "下載",
+                    "accessibility_label": "下載 SenseVoice Small"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "model-asr.cohere",
+            "rows": [
+              {
+                "id": "asr.cohere",
+                "kind": "asr",
+                "name": "Cohere Transcribe 03-2026 (fp16)",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 4.1 GB",
+                "status_text": "未下載",
+                "languages": "14 種語言，包括中文、英語、日語和韓語",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.cohere",
+                    "label": "下載",
+                    "accessibility_label": "下載 Cohere Transcribe 03-2026 (fp16)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "model-asr.nemotron",
+            "rows": [
+              {
+                "id": "asr.nemotron",
+                "kind": "asr",
+                "name": "Nemotron 3.5 ASR 0.6B (8bit)",
+                "default": false,
+                "installed": false,
+                "size_text": "需下載 755.8 MB",
+                "status_text": "未下載",
+                "languages": "28 種語言，包括中文、英語、日語和韓語",
+                "actions": [
+                  {
+                    "kind": "download",
+                    "model_id": "asr.nemotron",
+                    "label": "下載",
+                    "accessibility_label": "下載 Nemotron 3.5 ASR 0.6B (8bit)"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "llm": null,
+        "show_llm": false,
+        "hidden": null,
+        "hidden_open": false,
+        "advanced": {
+          "open": false,
+          "locale": "zh-Hant",
+          "value": "",
+          "selection": "自動",
+          "options": [
+            {
+              "label": "自動",
+              "value": ""
+            },
+            {
+              "label": "5 分鐘",
+              "value": "5m"
+            },
+            {
+              "label": "15 分鐘",
+              "value": "15m"
+            },
+            {
+              "label": "30 分鐘",
+              "value": "30m"
+            },
+            {
+              "label": "1 小時",
+              "value": "1h"
+            },
+            {
+              "label": "直到結束 Voxt",
+              "value": "quit"
+            }
+          ]
+        },
+        "delete": {},
+        "network": {
+          "open": false
+        },
+        "speech_context": "",
+        "speech_context_unused": false
+      },
+      "back_bar": {
+        "visible": false,
+        "text": "設定引導停在「歡迎」這一步"
+      },
+      "remote_cards": {
+        "kind": "asr",
+        "groups": [
+          {
+            "key": "remote-asr-online",
+            "title": "線上服務",
+            "caption": "只有選用這個服務的功能纔會把錄音發給它",
+            "cards": [
+              {
+                "kind": "asr",
+                "id": "openai",
+                "account": "asr.openai",
+                "name": "OpenAI Transcribe",
+                "model": "gpt-4o-mini-transcribe",
+                "where": "遠端",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "asr",
+                "id": "doubao",
+                "account": "asr.doubao",
+                "name": "豆包（火山引擎）",
+                "model": "volc.seedasr.sauc.duration",
+                "where": "遠端",
+                "realtime": true,
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "asr",
+                "id": "zhipu",
+                "account": "asr.zhipu",
+                "name": "智譜 GLM-ASR",
+                "model": "glm-asr-2512",
+                "where": "遠端",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "asr",
+                "id": "aliyun",
+                "account": "asr.aliyun",
+                "name": "阿里雲百煉 ASR",
+                "model": "fun-asr-realtime",
+                "where": "遠端",
+                "realtime": true,
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "asr",
+                "id": "stepfun",
+                "account": "asr.stepfun",
+                "name": "階躍星辰",
+                "model": "step-asr",
+                "where": "遠端",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "asr",
+                "id": "mimo",
+                "account": "asr.mimo",
+                "name": "小米 MiMo",
+                "model": "mimo-v2.5-asr",
+                "where": "遠端",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "asr",
+                "id": "gemini",
+                "account": "asr.gemini",
+                "name": "Google Gemini",
+                "model": "gemini-3.5-transcribe-live",
+                "where": "遠端",
+                "realtime": true,
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "asr",
+                "id": "muse",
+                "account": "asr.muse",
+                "name": "Meta Muse Voice",
+                "model": "muse-voice-transcribe-1.0",
+                "where": "遠端",
+                "realtime": true,
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              }
+            ]
+          }
+        ]
+      },
+      "services": {
+        "kind": "llm",
+        "groups": [
+          {
+            "key": "remote-here",
+            "title": "本機",
+            "caption": "免費，文字不離開這台 Mac",
+            "cards": [
+              {
+                "kind": "llm",
+                "id": "ollama",
+                "account": "llm.ollama",
+                "name": "Ollama",
+                "model": "qwen3",
+                "where": "",
+                "configured": false,
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "omlx",
+                "account": "llm.omlx",
+                "name": "oMLX",
+                "model": "未選擇模型",
+                "where": "",
+                "configured": false,
+                "missing": "model",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "lmstudio",
+                "account": "llm.lmstudio",
+                "name": "LM Studio",
+                "model": "未選擇模型",
+                "where": "",
+                "configured": false,
+                "missing": "model",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              }
+            ]
+          },
+          {
+            "key": "remote-online",
+            "title": "線上服務",
+            "cards": [
+              {
+                "kind": "llm",
+                "id": "anthropic",
+                "account": "llm.anthropic",
+                "name": "Anthropic",
+                "model": "claude-haiku-5-5",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "gemini",
+                "account": "llm.gemini",
+                "name": "Google Gemini",
+                "model": "gemini-2.5-flash",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "openai",
+                "account": "llm.openai",
+                "name": "OpenAI",
+                "model": "gpt-4.1-mini",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "deepseek",
+                "account": "llm.deepseek",
+                "name": "DeepSeek",
+                "model": "deepseek-flash",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "openrouter",
+                "account": "llm.openrouter",
+                "name": "OpenRouter",
+                "model": "openai/gpt-4.1-mini",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "xai",
+                "account": "llm.xai",
+                "name": "xAI",
+                "model": "grok-4-1-fast-non-reasoning",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "zhipu",
+                "account": "llm.zhipu",
+                "name": "智譜 GLM",
+                "model": "glm-4.5-air",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "volcengine",
+                "account": "llm.volcengine",
+                "name": "火山方舟（豆包）",
+                "model": "doubao-seed-2-0-pro-260215",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "moonshot",
+                "account": "llm.moonshot",
+                "name": "Kimi（月之暗面）",
+                "model": "kimi-k2.5",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "minimax",
+                "account": "llm.minimax",
+                "name": "MiniMax",
+                "model": "MiniMax-M2.5",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "dashscope",
+                "account": "llm.dashscope",
+                "name": "通義千問（阿里雲百煉）",
+                "model": "qwen-plus",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "stepfun",
+                "account": "llm.stepfun",
+                "name": "階躍星辰",
+                "model": "step-3.5-flash",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "mimo",
+                "account": "llm.mimo",
+                "name": "小米 MiMo",
+                "model": "mimo-v2.5-pro",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "codex",
+                "account": "llm.codex",
+                "name": "ChatGPT (Codex)",
+                "model": "gpt-6.1-sol",
+                "where": "",
+                "configured": false,
+                "missing": "key",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              },
+              {
+                "kind": "llm",
+                "id": "custom",
+                "account": "llm.custom",
+                "name": "自訂（OpenAI 相容）",
+                "model": "未選擇模型",
+                "where": "",
+                "configured": false,
+                "missing": "endpoint",
+                "status": "neutral",
+                "status_text": "未設定",
+                "key_text": "…",
+                "key_status": "neutral"
+              }
+            ]
+          }
+        ]
+      },
+      "fallback": {}
+    }
+  }
+}

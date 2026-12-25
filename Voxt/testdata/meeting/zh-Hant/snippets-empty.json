@@ -1,0 +1,25 @@
+{
+  "name": "snippets-empty",
+  "kind": "snippets",
+  "snippets": {
+    "ready": true,
+    "rows": [],
+    "examples": [
+      {
+        "trigger": "我的工作電子郵件",
+        "text": "name@company.com"
+      },
+      {
+        "trigger": "我的辦公地址",
+        "text": "上海市浦東新區世紀大道 100 號"
+      },
+      {
+        "trigger": "我的會議連結",
+        "text": "zoom.us/j/1234567890"
+      }
+    ],
+    "total": 0,
+    "order": 0
+  },
+  "snippets_ui": {}
+}

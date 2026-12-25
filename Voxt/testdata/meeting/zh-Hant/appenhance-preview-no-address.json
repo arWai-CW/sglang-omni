@@ -1,0 +1,132 @@
+{
+  "name": "appenhance-preview-no-address",
+  "kind": "appenhance",
+  "appenhance": {
+    "enabled": true,
+    "enabled_text": "已開啟",
+    "selected": "g-work",
+    "groups": [
+      {
+        "id": "g-chat",
+        "name": "Team chat",
+        "summary": "Slack、WeChat",
+        "enabled": true,
+        "selected": false,
+        "matches": false
+      },
+      {
+        "id": "g-code",
+        "name": "Code review",
+        "summary": "github.com、gitlab.com/acme/*",
+        "enabled": true,
+        "selected": false,
+        "matches": false
+      },
+      {
+        "id": "g-work",
+        "name": "Work browser",
+        "summary": "Google Chrome",
+        "enabled": true,
+        "selected": true,
+        "matches": true
+      }
+    ],
+    "detail": {
+      "id": "g-work",
+      "name": "Work browser",
+      "enabled": true,
+      "prompt": "Formal English for {{APP_NAME}}.",
+      "features": [
+        {
+          "id": "transcribe",
+          "label": "轉錄",
+          "checked": true
+        },
+        {
+          "id": "translate",
+          "label": "翻譯",
+          "checked": true
+        },
+        {
+          "id": "rewrite",
+          "label": "提問",
+          "checked": true
+        }
+      ],
+      "apps": [
+        {
+          "ref": {
+            "bundle_id": "com.google.Chrome",
+            "name": "Google Chrome"
+          },
+          "browser": true
+        }
+      ],
+      "urls": [],
+      "url_input": "",
+      "auto_key": {
+        "options": [
+          {
+            "label": "不按鍵",
+            "value": ""
+          },
+          {
+            "label": "回車",
+            "value": "Return"
+          },
+          {
+            "label": "⌘回車",
+            "value": "Command+Return"
+          },
+          {
+            "label": "⇧回車",
+            "value": "Shift+Return"
+          },
+          {
+            "label": "⌃回車",
+            "value": "Control+Return"
+          },
+          {
+            "label": "⌥回車",
+            "value": "Option+Return"
+          },
+          {
+            "label": "自訂…",
+            "value": ""
+          }
+        ],
+        "value": "",
+        "current_label": "不按鍵",
+        "custom_label": "自訂…",
+        "custom": false,
+        "text": ""
+      },
+      "transcribe_cleanup": "default",
+      "title": "Work browser",
+      "where": "Google Chrome",
+      "use": "轉錄、翻譯、提問",
+      "facts": [
+        {
+          "name": "指令",
+          "text": "「Formal English for {{APP_NAME}}.」"
+        },
+        {
+          "name": "用於",
+          "text": "轉錄、翻譯、提問"
+        },
+        {
+          "name": "AI 整理",
+          "text": "和轉錄一樣"
+        },
+        {
+          "name": "然後按",
+          "text": "不按鍵"
+        },
+        {
+          "name": "規則",
+          "text": "已開啟"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "start-busy",
+  "kind": "start",
+  "start": {
+    "code": "meeting.busy",
+    "text": "已有一場會議正在錄製"
+  }
+}

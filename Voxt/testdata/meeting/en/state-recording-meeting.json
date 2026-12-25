@@ -64,6 +64,11 @@
         "selected": false
       },
       {
+        "id": "yue",
+        "title": "Cantonese",
+        "selected": false
+      },
+      {
         "id": "ja",
         "title": "Japanese",
         "selected": false

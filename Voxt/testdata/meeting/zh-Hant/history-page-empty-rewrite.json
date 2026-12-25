@@ -1,0 +1,27 @@
+{
+  "name": "history-page-empty-rewrite",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "rewrite",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [],
+    "empty": {
+      "search": false,
+      "kind": "rewrite",
+      "title": "還沒有提問紀錄",
+      "body": "回答會和你的指令一起顯示在這裡",
+      "action_label": "設定提問"
+    }
+  }
+}

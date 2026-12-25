@@ -1,0 +1,23 @@
+{
+  "name": "sglive-page-no-consent",
+  "kind": "sglive-page",
+  "sglive_page": {
+    "status": "SGLive 未開啟",
+    "problem": "開啟 SGLive 之前，請先在它的設定裡閱讀並允許它傳送的內容",
+    "first": {
+      "label": "SGLive 設定",
+      "action": "sglive"
+    },
+    "key": {
+      "id": "sglive/0",
+      "label": "SGLive",
+      "text": "未設定"
+    },
+    "model": "OpenAI · gpt-4.1",
+    "examples": [
+      "「開啟 Safari，查一下杭州的天氣」",
+      "「新增一條備忘錄，寫三個晚飯的主意」",
+      "「開啟下載資料夾裡最新的 PDF」"
+    ]
+  }
+}

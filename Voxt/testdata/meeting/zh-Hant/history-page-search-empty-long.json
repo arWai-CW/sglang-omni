@@ -1,0 +1,27 @@
+{
+  "name": "history-page-search-empty-long",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "transcribe",
+    "query": "a query whose visible form is longer than forty runes",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [],
+    "empty": {
+      "search": true,
+      "kind": "",
+      "title": "沒有與「a query whose visible form is longer tha…」比對的紀錄",
+      "body": "",
+      "action_label": "清除搜尋"
+    }
+  }
+}

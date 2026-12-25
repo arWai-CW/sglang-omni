@@ -141,6 +141,12 @@
           "selected": false
         },
         {
+          "language": "yue",
+          "thinking": {},
+          "label": "Cantonese",
+          "selected": false
+        },
+        {
           "language": "ja",
           "thinking": {},
           "label": "Japanese",

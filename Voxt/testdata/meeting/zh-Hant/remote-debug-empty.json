@@ -1,0 +1,13 @@
+{
+  "name": "remote-debug-empty",
+  "kind": "remote-debug",
+  "remote_debug": {
+    "ready": false,
+    "prompt_label": "系統提示詞",
+    "input_label": "辨識原文",
+    "edited": false,
+    "can_run": false,
+    "running": false,
+    "form": {}
+  }
+}

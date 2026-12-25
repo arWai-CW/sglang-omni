@@ -1,0 +1,101 @@
+{
+  "name": "history-detail-sound-both-unchanged",
+  "kind": "history",
+  "history": {
+    "read": true,
+    "error": "",
+    "kind": "transcribe",
+    "query": "",
+    "tabs": [
+      "全部",
+      "轉錄",
+      "翻譯",
+      "提問"
+    ],
+    "keep_history": true,
+    "settings_available": true,
+    "folder_notice": "",
+    "rows": [
+      {
+        "id": "history-inserted",
+        "title": "Weekly plan",
+        "failed_title": false,
+        "meta": "轉錄，在 Notes，5 分鐘前",
+        "selected": true,
+        "copy_text": "Weekly plan\nI'll send the new agenda tonight.",
+        "raw_copy_text": "weekly plan\nI'll send the new agenda tonight",
+        "can_reveal": true,
+        "retry": {
+          "available": true,
+          "wanted": false,
+          "active": false,
+          "label": "重新辨識",
+          "disabled": false,
+          "stage": "",
+          "stage_text": ""
+        }
+      }
+    ],
+    "detail": {
+      "id": "history-inserted",
+      "meta": "轉錄，在 Notes，5 分鐘前",
+      "text_blocks": [
+        {
+          "key": "hist-result",
+          "copy_label": "複製結果",
+          "text": "Weekly plan\nI'll send the new agenda tonight.",
+          "formatted": true
+        },
+        {
+          "key": "hist-said",
+          "title": "你說",
+          "copy_label": "複製辨識原文",
+          "text": "weekly plan\nI'll send the new agenda tonight"
+        }
+      ],
+      "note": "由 Fixture speech model 辨識，由 Fixture language model 整理，用時 1.2 s",
+      "copy_text": "Weekly plan\nI'll send the new agenda tonight.",
+      "can_reveal": true,
+      "retry": {
+        "available": true,
+        "wanted": false,
+        "active": false,
+        "label": "重新辨識",
+        "disabled": false,
+        "stage": "",
+        "stage_text": ""
+      },
+      "transcript": true,
+      "facts": [
+        {
+          "label": "時間",
+          "value": "1月2日 14:59"
+        },
+        {
+          "label": "應用程式規則",
+          "value": "Fixture rule（App）"
+        },
+        {
+          "label": "音效",
+          "value": "已濾除低頻嗡聲，音量未調整"
+        },
+        {
+          "label": "錄音",
+          "value": "7.5 s，送去辨識 2.5 s"
+        },
+        {
+          "label": "辨識",
+          "value": "850 ms"
+        },
+        {
+          "label": "整理",
+          "value": "1.2 s"
+        },
+        {
+          "label": "總計",
+          "value": "2.4 s"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "notices-models-both",
+  "kind": "shell-notices",
+  "shell_notices": [
+    {
+      "id": "problem/models",
+      "severity": "warning",
+      "title": "沒有模型",
+      "body": "先安裝語音辨識模型，再設定語言模型，就可以開始了",
+      "action_label": "開啟 AI 與語音"
+    }
+  ]
+}

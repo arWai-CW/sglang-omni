@@ -1,0 +1,8 @@
+{
+  "name": "start-model-unavailable",
+  "kind": "start",
+  "start": {
+    "code": "meeting.model.unavailable",
+    "text": "無法載入會議用的語音辨識模型：load failed"
+  }
+}
