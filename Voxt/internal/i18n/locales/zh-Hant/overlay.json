@@ -1,0 +1,17 @@
+{
+  "%d chars · %d lines": "%d 個字元 · %d 行",
+  "Back to answer": "返回答案",
+  "Delete session %d": "刪除工作階段 %d",
+  "Images sent with the instruction": "隨指令傳送的圖片",
+  "Inputs sent with the instruction": "隨指令傳送的內容",
+  "Resize the card": "調整卡片大小",
+  "Session title": "工作階段標題",
+  "Selected: %s": "選取的文字：%s",
+  "App enhancement: %s": "應用程式規則：%s",
+  "Edit the answer": "編輯結果",
+  "About the selection": "針對選取內容",
+  "Double-click to rename": "連按兩下改名",
+  "Switch to session %d": "切換到工作階段 %d",
+  "Ask about the selection": "就選取的文字提問",
+  "Use transcript": "用辨識原文"
+}
