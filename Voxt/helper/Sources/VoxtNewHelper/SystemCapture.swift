@@ -7,8 +7,10 @@ import os
 // capture.system's input: a Core Audio process tap (macOS 14.2+), as
 // Voxt 1.x's MeetingSystemAudioCapture. The tap takes every process's
 // sound but the helper's and VoxtNew's, mixed to mono, private and left
-// audible; a private aggregate device around the default output carries
-// it (tap auto-start, drift compensation) and an IOProc reads it. Unlike
+// audible; a private aggregate device carries the tap alone (tap auto-start)
+// and an IOProc reads it. The aggregate has no subdevice: with the output as
+// its subdevice macOS also puts that device's input streams in the IOProc's
+// buffers, so the mono tap buffer does not match the tap's format. Unlike
 // 1.x it follows the default output: a change calls outputChanged, and
 // CaptureRun builds a new tap. The permission is "System Audio
 // Recording" (NSAudioCaptureUsageDescription), which macOS asks for
@@ -82,12 +84,10 @@ final class SystemTap: @unchecked Sendable {
             let aggregate: [String: Any] = [
                 kAudioAggregateDeviceNameKey: "VoxtNew system audio",
                 kAudioAggregateDeviceUIDKey: "voxtnew.system." + UUID().uuidString,
-                kAudioAggregateDeviceMainSubDeviceKey: out.uid,
                 kAudioAggregateDeviceIsPrivateKey: true,
                 kAudioAggregateDeviceIsStackedKey: false,
                 kAudioAggregateDeviceTapAutoStartKey: true,
-                kAudioAggregateDeviceSubDeviceListKey: [[kAudioSubDeviceUIDKey: out.uid]],
-                kAudioAggregateDeviceTapListKey: [[kAudioSubTapDriftCompensationKey: true, kAudioSubTapUIDKey: desc.uuid.uuidString]],
+                kAudioAggregateDeviceTapListKey: [[kAudioSubTapUIDKey: desc.uuid.uuidString]],
             ]
             try check(AudioHardwareCreateAggregateDevice(aggregate as CFDictionary, &agg), "the aggregate device")
         } catch {
